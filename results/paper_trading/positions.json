@@ -21352,19 +21352,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2077,
     "total_scanned": 2077,
     "updated_utc": "2026-12-02T03:45:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2111,
-    "yf_downloadable": 2076,
-    "yf_unavailable_in_pool": 35,
-    "total_active": 2948,
-    "total_delisted": 1529,
-    "updated_utc": "2026-12-02T03:45:28Z"
+    "tiingo_eligible": 2112,
+    "yf_downloadable": 2079,
+    "yf_unavailable_in_pool": 33,
+    "total_active": 2961,
+    "total_delisted": 1516,
+    "updated_utc": "2026-12-02T17:52:03Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21465,7 +21465,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-01T11:13:10Z",
+  "tiingo_universe_synced_utc": "2026-12-02T17:52:03Z",
   "daily_summary": {
     "date": "2026-12-01",
     "updated_sgt": "2026-12-02 11:45 SGT",
@@ -21473,10 +21473,10 @@
     "spy_change_pct": 0.84,
     "vs_spy_pct": -1.02,
     "bullets": [
-      "Healthcare板块整体承压的核心在于市场对医疗健康类公司基本面的重新评估，而非单纯的情绪波动，这反映在板块指数全天持续走低的趋势中。（[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)）",
-      "CAH作为策略第一大贡献者，今日跌幅达-5.5%，尽管华尔街分析师给出买入建议，但这种分歧恰恰说明市场定价已经反映了对药品分销商商业模式的担忧——包括联邦调查等隐性风险因素压过了分红增长的吸引力，这直接拉低了策略净值-435美元。（[Forget Big Pharma. These 3 D…](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)、[Wall Street Bulls Look Optim…](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)）",
-      "策略净值-0.18%相比SPY +0.84%的-1.02%偏差，主要源于Healthcare板块四只大幅下跌的重仓股（CAH -5.5%、TFX -2.2%、ONC -1.0%、SGRY虽涨但+0.6%较弱）合计拉动净值下行超-685美元，而仅有REGN和VRSN的小幅上涨（+0.8%和+1.4%）无法对冲这一跌幅，导致策略在大盘上涨背景下明显跑输。（[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)）",
-      "医药分销商和部分医疗器械公司面临的系统性风险溢价上升，使得即便基本面稳健也难以抵御资金流出，这说明策略的Healthcare高配置在当前市场风格下成为了收益的桎梏而非引擎。（[Forget Big Pharma. These 3 D…](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)、[Wall Street Bulls Look Optim…](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)）"
+      "Healthcare\u677f\u5757\u6574\u4f53\u627f\u538b\u7684\u6838\u5fc3\u5728\u4e8e\u5e02\u573a\u5bf9\u533b\u7597\u5065\u5eb7\u7c7b\u516c\u53f8\u57fa\u672c\u9762\u7684\u91cd\u65b0\u8bc4\u4f30\uff0c\u800c\u975e\u5355\u7eaf\u7684\u60c5\u7eea\u6ce2\u52a8\uff0c\u8fd9\u53cd\u6620\u5728\u677f\u5757\u6307\u6570\u5168\u5929\u6301\u7eed\u8d70\u4f4e\u7684\u8d8b\u52bf\u4e2d\u3002\uff08[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)\u3001[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)\uff09",
+      "CAH\u4f5c\u4e3a\u7b56\u7565\u7b2c\u4e00\u5927\u8d21\u732e\u8005\uff0c\u4eca\u65e5\u8dcc\u5e45\u8fbe-5.5%\uff0c\u5c3d\u7ba1\u534e\u5c14\u8857\u5206\u6790\u5e08\u7ed9\u51fa\u4e70\u5165\u5efa\u8bae\uff0c\u4f46\u8fd9\u79cd\u5206\u6b67\u6070\u6070\u8bf4\u660e\u5e02\u573a\u5b9a\u4ef7\u5df2\u7ecf\u53cd\u6620\u4e86\u5bf9\u836f\u54c1\u5206\u9500\u5546\u5546\u4e1a\u6a21\u5f0f\u7684\u62c5\u5fe7\u2014\u2014\u5305\u62ec\u8054\u90a6\u8c03\u67e5\u7b49\u9690\u6027\u98ce\u9669\u56e0\u7d20\u538b\u8fc7\u4e86\u5206\u7ea2\u589e\u957f\u7684\u5438\u5f15\u529b\uff0c\u8fd9\u76f4\u63a5\u62c9\u4f4e\u4e86\u7b56\u7565\u51c0\u503c-435\u7f8e\u5143\u3002\uff08[Forget Big Pharma. These 3 D\u2026](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)\u3001[Wall Street Bulls Look Optim\u2026](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)\uff09",
+      "\u7b56\u7565\u51c0\u503c-0.18%\u76f8\u6bd4SPY +0.84%\u7684-1.02%\u504f\u5dee\uff0c\u4e3b\u8981\u6e90\u4e8eHealthcare\u677f\u5757\u56db\u53ea\u5927\u5e45\u4e0b\u8dcc\u7684\u91cd\u4ed3\u80a1\uff08CAH -5.5%\u3001TFX -2.2%\u3001ONC -1.0%\u3001SGRY\u867d\u6da8\u4f46+0.6%\u8f83\u5f31\uff09\u5408\u8ba1\u62c9\u52a8\u51c0\u503c\u4e0b\u884c\u8d85-685\u7f8e\u5143\uff0c\u800c\u4ec5\u6709REGN\u548cVRSN\u7684\u5c0f\u5e45\u4e0a\u6da8\uff08+0.8%\u548c+1.4%\uff09\u65e0\u6cd5\u5bf9\u51b2\u8fd9\u4e00\u8dcc\u5e45\uff0c\u5bfc\u81f4\u7b56\u7565\u5728\u5927\u76d8\u4e0a\u6da8\u80cc\u666f\u4e0b\u660e\u663e\u8dd1\u8f93\u3002\uff08[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)\u3001[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)\uff09",
+      "\u533b\u836f\u5206\u9500\u5546\u548c\u90e8\u5206\u533b\u7597\u5668\u68b0\u516c\u53f8\u9762\u4e34\u7684\u7cfb\u7edf\u6027\u98ce\u9669\u6ea2\u4ef7\u4e0a\u5347\uff0c\u4f7f\u5f97\u5373\u4fbf\u57fa\u672c\u9762\u7a33\u5065\u4e5f\u96be\u4ee5\u62b5\u5fa1\u8d44\u91d1\u6d41\u51fa\uff0c\u8fd9\u8bf4\u660e\u7b56\u7565\u7684Healthcare\u9ad8\u914d\u7f6e\u5728\u5f53\u524d\u5e02\u573a\u98ce\u683c\u4e0b\u6210\u4e3a\u4e86\u6536\u76ca\u7684\u684e\u688f\u800c\u975e\u5f15\u64ce\u3002\uff08[Forget Big Pharma. These 3 D\u2026](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)\u3001[Wall Street Bulls Look Optim\u2026](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)\uff09"
     ],
     "news": [
       {
