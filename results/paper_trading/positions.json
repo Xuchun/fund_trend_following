@@ -4,8 +4,8 @@
   "start_date": "2026-06-19",
   "live_start_date": "2026-07-01",
   "initial_nav": 200000.0,
-  "last_update_date": "2026-11-30",
-  "cash": 47298.24575674291,
+  "last_update_date": "2026-12-01",
+  "cash": 21003.777543031898,
   "positions": [
     {
       "ticker": "REGN",
@@ -22,8 +22,8 @@
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 969.6,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 977.83,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -43,8 +43,8 @@
       "lowest_low": 164.0,
       "atr_at_entry": 4.2481,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 175.06,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 174.36,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -59,13 +59,13 @@
       "entry_price": 313.3831,
       "shares": 25,
       "stop_loss": 296.9591,
-      "trail_stop": 300.072886,
-      "highest_high": 324.67,
+      "trail_stop": 302.763473,
+      "highest_high": 327.88,
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 323.26,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 327.87,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -101,13 +101,13 @@
       "entry_price": 513.9735,
       "shares": 15,
       "stop_loss": 492.2517,
-      "trail_stop": 514.986862,
-      "highest_high": 548.49,
+      "trail_stop": 518.209344,
+      "highest_high": 551.72,
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 546.75,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 546.17,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -124,11 +124,11 @@
       "stop_loss": 252.2558,
       "trail_stop": 266.576776,
       "highest_high": 285.08,
-      "lowest_low": 263.92,
+      "lowest_low": 263.0,
       "atr_at_entry": 6.7949,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 280.81,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 265.27,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -148,8 +148,8 @@
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 36.48,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 36.35,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Financial Services"
@@ -169,8 +169,8 @@
       "lowest_low": 385.0,
       "atr_at_entry": 12.7293,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 430.26,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 426.0,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.22,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -190,8 +190,8 @@
       "lowest_low": 26.285,
       "atr_at_entry": 0.8349,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 26.4,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 26.57,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.29,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -211,8 +211,8 @@
       "lowest_low": 55.13,
       "atr_at_entry": 1.9988,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 62.05,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 62.1,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -232,8 +232,8 @@
       "lowest_low": 170.865,
       "atr_at_entry": 5.7708,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 178.73,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 175.67,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.24,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -253,8 +253,8 @@
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 172.96,
-      "last_price_date": "2026-11-30",
+      "last_known_price": 172.02,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Defensive"
@@ -269,16 +269,100 @@
       "entry_price": 157.9978,
       "shares": 47,
       "stop_loss": 149.3652,
-      "trail_stop": 155.25767,
+      "trail_stop": 155.506367,
       "highest_high": 169.41,
       "lowest_low": 157.5,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 168.31,
-      "last_price_date": "2026-11-27",
+      "last_known_price": 164.62,
+      "last_price_date": "2026-12-01",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
+    },
+    {
+      "ticker": "ROIV",
+      "signal_date": "2026-11-30",
+      "signal_price": 44.57,
+      "signal_strength": 1.0298,
+      "entry_date": "2026-12-01",
+      "open_price": 44.66,
+      "entry_price": 44.7047,
+      "shares": 167,
+      "stop_loss": 41.6381,
+      "trail_stop": 41.032638,
+      "highest_high": 45.62,
+      "lowest_low": 44.17,
+      "atr_at_entry": 1.5333,
+      "R_at_backtest_end": 0.0,
+      "last_known_price": 45.19,
+      "last_price_date": "2026-12-01",
+      "entry_commission": 2.24,
+      "entry_regime": "BULL",
+      "sector": "Healthcare"
+    },
+    {
+      "ticker": "DIS",
+      "signal_date": "2026-11-30",
+      "signal_price": 128.59,
+      "signal_strength": 1.0087,
+      "entry_date": "2026-12-01",
+      "open_price": 128.03,
+      "entry_price": 128.158,
+      "shares": 58,
+      "stop_loss": 122.3952,
+      "trail_stop": 122.844104,
+      "highest_high": 131.59,
+      "lowest_low": 128.03,
+      "atr_at_entry": 2.8814,
+      "R_at_backtest_end": 0.0,
+      "last_known_price": 130.98,
+      "last_price_date": "2026-12-01",
+      "entry_commission": 2.23,
+      "entry_regime": "BULL",
+      "sector": "Communication Services"
+    },
+    {
+      "ticker": "G",
+      "signal_date": "2026-11-30",
+      "signal_price": 45.24,
+      "signal_strength": 1.0018,
+      "entry_date": "2026-12-01",
+      "open_price": 45.09,
+      "entry_price": 45.1351,
+      "shares": 83,
+      "stop_loss": 42.4833,
+      "trail_stop": 41.627129,
+      "highest_high": 45.55,
+      "lowest_low": 44.59,
+      "atr_at_entry": 1.3259,
+      "R_at_backtest_end": 0.0,
+      "last_known_price": 44.81,
+      "last_price_date": "2026-12-01",
+      "entry_commission": 1.12,
+      "entry_regime": "BULL",
+      "sector": "Technology"
+    },
+    {
+      "ticker": "ANF",
+      "signal_date": "2026-11-30",
+      "signal_price": 186.12,
+      "signal_strength": 1.0017,
+      "entry_date": "2026-12-01",
+      "open_price": 183.67,
+      "entry_price": 183.8537,
+      "shares": 41,
+      "stop_loss": 166.2009,
+      "trail_stop": 166.602615,
+      "highest_high": 193.48,
+      "lowest_low": 182.0,
+      "atr_at_entry": 8.8264,
+      "R_at_backtest_end": 0.0,
+      "last_known_price": 191.37,
+      "last_price_date": "2026-12-01",
+      "entry_commission": 2.26,
+      "entry_regime": "BULL",
+      "sector": "Consumer Cyclical"
     }
   ],
   "closed_trades": [
@@ -4725,53 +4809,59 @@
       "nav": 149255.34,
       "regime": "BULL",
       "spy_close": 732.92
+    },
+    {
+      "date": "2026-12-01",
+      "nav": 148984.56,
+      "regime": "BULL",
+      "spy_close": 739.05
     }
   ],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "ticker": "CAH",
+      "exit_reason": "trailing_stop",
+      "stop_used": 266.5768,
+      "shares": 28,
+      "open_price": 265.58,
+      "entry_price": 265.8456,
+      "entry_date": "2026-11-06",
+      "signal_date": "2026-11-05",
+      "signal_price": 267.82,
+      "signal_strength": 1.0211,
+      "stop_loss": 252.2558,
+      "atr_at_entry": 6.7949,
+      "highest_high": 285.08,
+      "lowest_low": 263.0,
+      "trail_stop_at_exit": 266.576776,
+      "atr_at_exit": 6.7513,
+      "detected_date": "2026-12-01",
+      "entry_commission": 2.23,
+      "entry_regime": "BULL"
+    }
+  ],
   "pending_entries": [
     {
-      "ticker": "ROIV",
-      "signal_date": "2026-11-30",
-      "signal_price": 44.57,
-      "stop_price": 41.5034,
-      "shares": 167,
-      "atr": 1.5333,
-      "signal_strength": 1.0298,
-      "trade_risk": 0.0034,
-      "notional": 7443.19
+      "ticker": "SN",
+      "signal_date": "2026-12-01",
+      "signal_price": 240.42,
+      "stop_price": 223.2294,
+      "shares": 31,
+      "atr": 8.5953,
+      "signal_strength": 1.006,
+      "trade_risk": 0.0036,
+      "notional": 7453.02
     },
     {
-      "ticker": "DIS",
-      "signal_date": "2026-11-30",
-      "signal_price": 128.59,
-      "stop_price": 122.8273,
-      "shares": 58,
-      "atr": 2.8814,
-      "signal_strength": 1.0087,
-      "trade_risk": 0.0022,
-      "notional": 7458.22
-    },
-    {
-      "ticker": "G",
-      "signal_date": "2026-11-30",
-      "signal_price": 45.24,
-      "stop_price": 42.5882,
-      "shares": 82,
-      "atr": 1.3259,
-      "signal_strength": 1.0018,
-      "trade_risk": 0.0015,
-      "notional": 3709.68
-    },
-    {
-      "ticker": "ANF",
-      "signal_date": "2026-11-30",
-      "signal_price": 186.12,
-      "stop_price": 168.4671,
-      "shares": 40,
-      "atr": 8.8264,
-      "signal_strength": 1.0017,
-      "trade_risk": 0.0047,
-      "notional": 7444.8
+      "ticker": "EL",
+      "signal_date": "2026-12-01",
+      "signal_price": 116.46,
+      "stop_price": 108.2081,
+      "shares": 64,
+      "atr": 4.126,
+      "signal_strength": 1.004,
+      "trade_risk": 0.0035,
+      "notional": 7453.44
     }
   ],
   "signals_history": [
@@ -21017,122 +21107,246 @@
           "strength": 1.0017
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "regime": "BULL",
+      "spy_close": 739.05,
+      "n_candidates": 2,
+      "n_entries": 2,
+      "n_executed": 4,
+      "n_exits": 1,
+      "n_raw_breakouts": 2,
+      "n_heat_blocked": 0,
+      "n_cash_blocked": 0,
+      "n_corr_reduced": 0,
+      "n_price_filtered": 253,
+      "n_adv_filtered": 528,
+      "n_breakout_filtered": 1256,
+      "n_atr_filtered": 0,
+      "n_stop_dist_filtered": 1,
+      "n_volume_filtered": 4,
+      "n_stale_filtered": 1,
+      "spy_pct_above_sma200": 1.0213,
+      "exits_executed": [],
+      "entries_executed": [
+        {
+          "ticker": "ROIV",
+          "signal_date": "2026-11-30",
+          "signal_price": 44.57,
+          "open_price": 44.66,
+          "entry_price": 44.7047,
+          "shares": 167,
+          "stop_price": 41.6381,
+          "trade_risk": 0.0034
+        },
+        {
+          "ticker": "DIS",
+          "signal_date": "2026-11-30",
+          "signal_price": 128.59,
+          "open_price": 128.03,
+          "entry_price": 128.158,
+          "shares": 58,
+          "stop_price": 122.3952,
+          "trade_risk": 0.0022
+        },
+        {
+          "ticker": "G",
+          "signal_date": "2026-11-30",
+          "signal_price": 45.24,
+          "open_price": 45.09,
+          "entry_price": 45.1351,
+          "shares": 83,
+          "stop_price": 42.4833,
+          "trade_risk": 0.0015
+        },
+        {
+          "ticker": "ANF",
+          "signal_date": "2026-11-30",
+          "signal_price": 186.12,
+          "open_price": 183.67,
+          "entry_price": 183.8537,
+          "shares": 41,
+          "stop_price": 166.2009,
+          "trade_risk": 0.0048
+        }
+      ],
+      "exit_signals": [
+        {
+          "ticker": "CAH",
+          "exit_reason": "trailing_stop",
+          "stop_used": 266.5768,
+          "shares": 28
+        }
+      ],
+      "candidate_signals": [
+        {
+          "ticker": "SN",
+          "signal_price": 240.42,
+          "stop_price": 223.2294,
+          "shares": 31,
+          "trade_risk": 0.0036,
+          "strength": 1.006,
+          "rejection": null,
+          "corr_with": null,
+          "stop_distance_pct": 0.071503,
+          "atr_pct": 0.035751,
+          "adv60_m": 317.024,
+          "vol_ratio": 11.748
+        },
+        {
+          "ticker": "EL",
+          "signal_price": 116.46,
+          "stop_price": 108.2081,
+          "shares": 64,
+          "trade_risk": 0.0035,
+          "strength": 1.004,
+          "rejection": null,
+          "corr_with": null,
+          "stop_distance_pct": 0.070856,
+          "atr_pct": 0.035428,
+          "adv60_m": 346.272,
+          "vol_ratio": 1.5653
+        }
+      ],
+      "entry_signals": [
+        {
+          "ticker": "SN",
+          "signal_price": 240.42,
+          "stop_price": 223.2294,
+          "shares": 31,
+          "trade_risk": 0.0036,
+          "strength": 1.006
+        },
+        {
+          "ticker": "EL",
+          "signal_price": 116.46,
+          "stop_price": 108.2081,
+          "shares": 64,
+          "trade_risk": 0.0035,
+          "strength": 1.004
+        }
+      ]
     }
   ],
-  "last_update_utc": "2026-12-01T17:02:36Z",
+  "last_update_utc": "2026-12-02T03:45:19Z",
   "today_signals": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "regime": "BULL",
-    "spy_close": 732.92,
-    "n_candidates": 4,
-    "n_entries": 4,
-    "n_executed": 0,
-    "n_exits": 0,
-    "n_raw_breakouts": 4,
+    "spy_close": 739.05,
+    "n_candidates": 2,
+    "n_entries": 2,
+    "n_executed": 4,
+    "n_exits": 1,
+    "n_raw_breakouts": 2,
     "n_heat_blocked": 0,
     "n_cash_blocked": 0,
-    "n_corr_reduced": 1,
+    "n_corr_reduced": 0,
     "n_price_filtered": 253,
-    "n_adv_filtered": 533,
+    "n_adv_filtered": 528,
     "n_breakout_filtered": 1256,
     "n_atr_filtered": 0,
     "n_stop_dist_filtered": 1,
-    "n_volume_filtered": 1,
-    "n_stale_filtered": 2,
-    "spy_pct_above_sma200": 0.8935,
+    "n_volume_filtered": 4,
+    "n_stale_filtered": 1,
+    "spy_pct_above_sma200": 1.0213,
     "exits_executed": [],
-    "entries_executed": [],
-    "exit_signals": [],
-    "candidate_signals": [
+    "entries_executed": [
       {
         "ticker": "ROIV",
+        "signal_date": "2026-11-30",
         "signal_price": 44.57,
-        "stop_price": 41.5034,
+        "open_price": 44.66,
+        "entry_price": 44.7047,
         "shares": 167,
-        "trade_risk": 0.0034,
-        "strength": 1.0298,
-        "rejection": null,
-        "corr_with": null,
-        "stop_distance_pct": 0.068803,
-        "atr_pct": 0.034402,
-        "adv60_m": 295.801,
-        "vol_ratio": 1.6068
+        "stop_price": 41.6381,
+        "trade_risk": 0.0034
       },
       {
         "ticker": "DIS",
+        "signal_date": "2026-11-30",
         "signal_price": 128.59,
-        "stop_price": 122.8273,
+        "open_price": 128.03,
+        "entry_price": 128.158,
         "shares": 58,
-        "trade_risk": 0.0022,
-        "strength": 1.0087,
-        "rejection": null,
-        "corr_with": null,
-        "stop_distance_pct": 0.044815,
-        "atr_pct": 0.022407,
-        "adv60_m": 1013.355,
-        "vol_ratio": 2.5731
+        "stop_price": 122.3952,
+        "trade_risk": 0.0022
       },
       {
         "ticker": "G",
+        "signal_date": "2026-11-30",
         "signal_price": 45.24,
-        "stop_price": 42.5882,
-        "shares": 82,
-        "trade_risk": 0.0015,
-        "strength": 1.0018,
-        "rejection": "corr_reduced",
-        "corr_with": "PCTY",
-        "stop_distance_pct": 0.058617,
-        "atr_pct": 0.029309,
-        "adv60_m": 75.469,
-        "vol_ratio": 1.8552
+        "open_price": 45.09,
+        "entry_price": 45.1351,
+        "shares": 83,
+        "stop_price": 42.4833,
+        "trade_risk": 0.0015
       },
       {
         "ticker": "ANF",
+        "signal_date": "2026-11-30",
         "signal_price": 186.12,
-        "stop_price": 168.4671,
-        "shares": 40,
-        "trade_risk": 0.0047,
-        "strength": 1.0017,
+        "open_price": 183.67,
+        "entry_price": 183.8537,
+        "shares": 41,
+        "stop_price": 166.2009,
+        "trade_risk": 0.0048
+      }
+    ],
+    "exit_signals": [
+      {
+        "ticker": "CAH",
+        "exit_reason": "trailing_stop",
+        "stop_used": 266.5768,
+        "shares": 28
+      }
+    ],
+    "candidate_signals": [
+      {
+        "ticker": "SN",
+        "signal_price": 240.42,
+        "stop_price": 223.2294,
+        "shares": 31,
+        "trade_risk": 0.0036,
+        "strength": 1.006,
         "rejection": null,
         "corr_with": null,
-        "stop_distance_pct": 0.094847,
-        "atr_pct": 0.047423,
-        "adv60_m": 193.401,
-        "vol_ratio": 1.7189
+        "stop_distance_pct": 0.071503,
+        "atr_pct": 0.035751,
+        "adv60_m": 317.024,
+        "vol_ratio": 11.748
+      },
+      {
+        "ticker": "EL",
+        "signal_price": 116.46,
+        "stop_price": 108.2081,
+        "shares": 64,
+        "trade_risk": 0.0035,
+        "strength": 1.004,
+        "rejection": null,
+        "corr_with": null,
+        "stop_distance_pct": 0.070856,
+        "atr_pct": 0.035428,
+        "adv60_m": 346.272,
+        "vol_ratio": 1.5653
       }
     ],
     "entry_signals": [
       {
-        "ticker": "ROIV",
-        "signal_price": 44.57,
-        "stop_price": 41.5034,
-        "shares": 167,
-        "trade_risk": 0.0034,
-        "strength": 1.0298
+        "ticker": "SN",
+        "signal_price": 240.42,
+        "stop_price": 223.2294,
+        "shares": 31,
+        "trade_risk": 0.0036,
+        "strength": 1.006
       },
       {
-        "ticker": "DIS",
-        "signal_price": 128.59,
-        "stop_price": 122.8273,
-        "shares": 58,
-        "trade_risk": 0.0022,
-        "strength": 1.0087
-      },
-      {
-        "ticker": "G",
-        "signal_price": 45.24,
-        "stop_price": 42.5882,
-        "shares": 82,
-        "trade_risk": 0.0015,
-        "strength": 1.0018
-      },
-      {
-        "ticker": "ANF",
-        "signal_price": 186.12,
-        "stop_price": 168.4671,
-        "shares": 40,
-        "trade_risk": 0.0047,
-        "strength": 1.0017
+        "ticker": "EL",
+        "signal_price": 116.46,
+        "stop_price": 108.2081,
+        "shares": 64,
+        "trade_risk": 0.0035,
+        "strength": 1.004
       }
     ]
   },
@@ -21140,17 +21354,17 @@
   "universe_size": 2194,
   "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
-    "downloaded_count": 2098,
-    "total_scanned": 2111,
-    "updated_utc": "2026-12-01T17:02:35Z"
+    "downloaded_count": 2077,
+    "total_scanned": 2077,
+    "updated_utc": "2026-12-02T03:45:17Z"
   },
   "universe_stats": {
     "tiingo_eligible": 2111,
-    "yf_downloadable": 2077,
-    "yf_unavailable_in_pool": 34,
+    "yf_downloadable": 2076,
+    "yf_unavailable_in_pool": 35,
     "total_active": 2948,
     "total_delisted": 1529,
-    "updated_utc": "2026-12-01T17:02:46Z"
+    "updated_utc": "2026-12-02T03:45:28Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21242,6 +21456,7 @@
     "TRUE",
     "TTM",
     "TWO",
+    "VAL",
     "WBD",
     "WBS",
     "WFC-P-L",
@@ -21252,51 +21467,47 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-01T11:13:10Z",
   "daily_summary": {
-    "date": "2026-11-30",
-    "updated_sgt": "2026-12-02 01:02 SGT",
-    "nav_change_pct": -0.11,
-    "spy_change_pct": 0.63,
-    "vs_spy_pct": -0.75,
+    "date": "2026-12-01",
+    "updated_sgt": "2026-12-02 11:45 SGT",
+    "nav_change_pct": -0.18,
+    "spy_change_pct": 0.84,
+    "vs_spy_pct": -1.02,
     "bullets": [
-      "Healthcare板块今日整体承压下行，核心驱动是大型生物制药和医疗服务公司的集体回调，其中龙头个股REGN（-2.3%）、GILD（-1.0%）、SGRY（-1.3%）等权重标的同步下跌，反映出板块内缺乏上升动能，仅有ONC等小盘股（+2.6%）的个别强势难以扭转整体颓势。 （[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-205303792.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-premarket-141513312.html)）",
-      "策略净值相对SPY出现-0.75%的显著分歧，主要源于重仓Healthcare板块在市场轮动中掉队，而SPY受益于更广泛的涨幅分布，特别是策略持仓中REGN单只标的就造成-$180的净值拖累，占净值跌幅的绝对主导。 （[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-205303792.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html)）",
-      "尽管新闻[4]和[5]提及存在市场轮动机会和部分强势个股，但这些信息的参考意义有限——REGN作为被报道具有\"强势动能\"的标的反而领跌-2.3%，说明市场情绪或基本面可能出现超预期的负面变化，导致Healthcare板块整体陷入调整周期而非参与轮动。 （[This ETF Has Nearly Quadrupl…](https://www.fool.com/investing/2026/11/30/etf-xlv-nearly-quadrupled-sp-500-return-2026-buying-today-set-you-up-for-life/)、[Three U.S. stocks with stron…](https://finance.yahoo.com/markets/stocks/articles/three-u-stocks-strong-momentum-142700462.html)）",
-      "策略的Healthcare超配头寸未能在今日获得收益补偿，反而因REGN、SGRY、GILD等核心持仓的同向下跌而加大了相对SPY的回撤幅度，这反映出板块集中度高、个股相关性强的特征在下行周期中放大了风险。 （[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-205303792.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-premarket-141513312.html)）"
+      "Healthcare板块整体承压的核心在于市场对医疗健康类公司基本面的重新评估，而非单纯的情绪波动，这反映在板块指数全天持续走低的趋势中。（[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)）",
+      "CAH作为策略第一大贡献者，今日跌幅达-5.5%，尽管华尔街分析师给出买入建议，但这种分歧恰恰说明市场定价已经反映了对药品分销商商业模式的担忧——包括联邦调查等隐性风险因素压过了分红增长的吸引力，这直接拉低了策略净值-435美元。（[Forget Big Pharma. These 3 D…](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)、[Wall Street Bulls Look Optim…](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)）",
+      "策略净值-0.18%相比SPY +0.84%的-1.02%偏差，主要源于Healthcare板块四只大幅下跌的重仓股（CAH -5.5%、TFX -2.2%、ONC -1.0%、SGRY虽涨但+0.6%较弱）合计拉动净值下行超-685美元，而仅有REGN和VRSN的小幅上涨（+0.8%和+1.4%）无法对冲这一跌幅，导致策略在大盘上涨背景下明显跑输。（[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html)、[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html)）",
+      "医药分销商和部分医疗器械公司面临的系统性风险溢价上升，使得即便基本面稳健也难以抵御资金流出，这说明策略的Healthcare高配置在当前市场风格下成为了收益的桎梏而非引擎。（[Forget Big Pharma. These 3 D…](https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/)、[Wall Street Bulls Look Optim…](https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html)）"
     ],
     "news": [
       {
-        "title": "Sector Update: Healthcare Stocks Edge Higher Late Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-edge-higher-205303792.html"
+        "title": "Sector Update: Healthcare Stocks Decline Late Afternoon",
+        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-afternoon-205051762.html"
       },
       {
-        "title": "Sector Update: Healthcare Stocks Decline Monday Afternoon",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-monday-185053793.html"
+        "title": "Sector Update: Healthcare Stocks Decline Tuesday Afternoon",
+        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-decline-tuesday-183639948.html"
       },
       {
-        "title": "Sector Update: Healthcare Stocks Mixed Premarket Monday",
-        "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-mixed-premarket-141513312.html"
+        "title": "Forget Big Pharma. These 3 Drug Distributors Are Quietly Growing Their Dividends",
+        "url": "https://247wallst.com/investing/2026/12/01/forget-big-pharma-these-3-drug-distributors-are-quietly-growing-their-dividends/"
       },
       {
-        "title": "This ETF Has Nearly Quadrupled the S&P 500's Return in 2026. Could Buying It Today Set You Up for Life?",
-        "url": "https://www.fool.com/investing/2026/11/30/etf-xlv-nearly-quadrupled-sp-500-return-2026-buying-today-set-you-up-for-life/"
-      },
-      {
-        "title": "Three U.S. stocks with strong momentum: REGN, INSM, and NTSK",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/three-u-stocks-strong-momentum-142700462.html"
+        "title": "Wall Street Bulls Look Optimistic About Cardinal (CAH): Should You Buy?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html"
       }
     ]
   },
   "last_no_op_utc": "2026-11-28T15:52:16Z",
   "download_log": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "attempts": [
       {
-        "time_sgt": "2026-12-02 01:02 SGT",
+        "time_sgt": "2026-12-02 11:45 SGT",
         "type": "main_download",
         "status": "success",
-        "total": 2111,
-        "success": 2098,
-        "cumulative_success": 2098,
+        "total": 2077,
+        "success": 2077,
+        "cumulative_success": 2077,
         "failed": 0,
         "next_retry_sgt": null,
         "seq": 1
