@@ -21583,19 +21583,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2112,
-    "yf_downloadable": 2079,
-    "yf_unavailable_in_pool": 33,
+    "tiingo_eligible": 2113,
+    "yf_downloadable": 2076,
+    "yf_unavailable_in_pool": 37,
     "total_active": 2961,
     "total_delisted": 1516,
-    "updated_utc": "2026-12-02T22:26:27Z"
+    "updated_utc": "2026-12-03T21:50:05Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21696,7 +21696,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-02T17:52:03Z",
+  "tiingo_universe_synced_utc": "2026-12-03T21:50:05Z",
   "daily_summary": {
     "date": "2026-12-02",
     "updated_sgt": "2026-12-03 06:26 SGT",
@@ -21704,10 +21704,10 @@
     "spy_change_pct": -0.03,
     "vs_spy_pct": 1.43,
     "bullets": [
-      "芯片股今日大涨反映市场对半导体行业基本面的乐观预期，12月开盘以来的强劲表现暗示投资者认为当前回调已充分消化悲观预期，激发了对科技板块的反弹需求。（[Chip Stocks Just Had Their B…](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)）",
-      "英伟达作为芯片板块的权重之王，其股价走势对整个板块的情绪影响巨大，今日市场可能在CEO国会听证前后的波动中寻找到积极信号，使得芯片相关标的获得资金青睐。（[SMH vs. SOXX: Nvidia is the …](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)、[Huang Capitol Hill Show Trig…](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)）",
-      "策略净值相比SPY高出1.43%的超额收益主要来自于科技板块持仓中PCTY（+4.6%，贡献+$330）和非科技类重仓IBN（+2.7%，贡献+$217）、ROIV（+3.3%，贡献+$247）的强势表现，这些标的的涨幅远超大盘跌幅，完全抵消了ANF（-2.2%，贡献-$175）的下跌拖累。（[Chip Stocks Just Had Their B…](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)、[SMH vs. SOXX: Nvidia is the …](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)）",
-      "由于策略重仓Technology板块而SPY作为大盘指数权重均衡分散，策略中的PCTY等科技类个股的爆发性涨幅在SPY中的权重占比相对较小，导致策略的涨幅被这些高beta持仓显著放大，从而产生了相对于SPY的正向偏差。（[Chip Stocks Just Had Their B…](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)、[SMH vs. SOXX: Nvidia is the …](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)）"
+      "\u82af\u7247\u80a1\u4eca\u65e5\u5927\u6da8\u53cd\u6620\u5e02\u573a\u5bf9\u534a\u5bfc\u4f53\u884c\u4e1a\u57fa\u672c\u9762\u7684\u4e50\u89c2\u9884\u671f\uff0c12\u6708\u5f00\u76d8\u4ee5\u6765\u7684\u5f3a\u52b2\u8868\u73b0\u6697\u793a\u6295\u8d44\u8005\u8ba4\u4e3a\u5f53\u524d\u56de\u8c03\u5df2\u5145\u5206\u6d88\u5316\u60b2\u89c2\u9884\u671f\uff0c\u6fc0\u53d1\u4e86\u5bf9\u79d1\u6280\u677f\u5757\u7684\u53cd\u5f39\u9700\u6c42\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\uff09",
+      "\u82f1\u4f1f\u8fbe\u4f5c\u4e3a\u82af\u7247\u677f\u5757\u7684\u6743\u91cd\u4e4b\u738b\uff0c\u5176\u80a1\u4ef7\u8d70\u52bf\u5bf9\u6574\u4e2a\u677f\u5757\u7684\u60c5\u7eea\u5f71\u54cd\u5de8\u5927\uff0c\u4eca\u65e5\u5e02\u573a\u53ef\u80fd\u5728CEO\u56fd\u4f1a\u542c\u8bc1\u524d\u540e\u7684\u6ce2\u52a8\u4e2d\u5bfb\u627e\u5230\u79ef\u6781\u4fe1\u53f7\uff0c\u4f7f\u5f97\u82af\u7247\u76f8\u5173\u6807\u7684\u83b7\u5f97\u8d44\u91d1\u9752\u7750\u3002\uff08[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\u3001[Huang Capitol Hill Show Trig\u2026](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)\uff09",
+      "\u7b56\u7565\u51c0\u503c\u76f8\u6bd4SPY\u9ad8\u51fa1.43%\u7684\u8d85\u989d\u6536\u76ca\u4e3b\u8981\u6765\u81ea\u4e8e\u79d1\u6280\u677f\u5757\u6301\u4ed3\u4e2dPCTY\uff08+4.6%\uff0c\u8d21\u732e+$330\uff09\u548c\u975e\u79d1\u6280\u7c7b\u91cd\u4ed3IBN\uff08+2.7%\uff0c\u8d21\u732e+$217\uff09\u3001ROIV\uff08+3.3%\uff0c\u8d21\u732e+$247\uff09\u7684\u5f3a\u52bf\u8868\u73b0\uff0c\u8fd9\u4e9b\u6807\u7684\u7684\u6da8\u5e45\u8fdc\u8d85\u5927\u76d8\u8dcc\u5e45\uff0c\u5b8c\u5168\u62b5\u6d88\u4e86ANF\uff08-2.2%\uff0c\u8d21\u732e-$175\uff09\u7684\u4e0b\u8dcc\u62d6\u7d2f\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\u3001[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\uff09",
+      "\u7531\u4e8e\u7b56\u7565\u91cd\u4ed3Technology\u677f\u5757\u800cSPY\u4f5c\u4e3a\u5927\u76d8\u6307\u6570\u6743\u91cd\u5747\u8861\u5206\u6563\uff0c\u7b56\u7565\u4e2d\u7684PCTY\u7b49\u79d1\u6280\u7c7b\u4e2a\u80a1\u7684\u7206\u53d1\u6027\u6da8\u5e45\u5728SPY\u4e2d\u7684\u6743\u91cd\u5360\u6bd4\u76f8\u5bf9\u8f83\u5c0f\uff0c\u5bfc\u81f4\u7b56\u7565\u7684\u6da8\u5e45\u88ab\u8fd9\u4e9b\u9ad8beta\u6301\u4ed3\u663e\u8457\u653e\u5927\uff0c\u4ece\u800c\u4ea7\u751f\u4e86\u76f8\u5bf9\u4e8eSPY\u7684\u6b63\u5411\u504f\u5dee\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\u3001[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\uff09"
     ],
     "news": [
       {
