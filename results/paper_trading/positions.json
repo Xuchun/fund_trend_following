@@ -21583,7 +21583,7 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
+  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
@@ -21698,56 +21698,38 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-03T21:50:05Z",
   "daily_summary": {
-    "date": "2026-12-02",
-    "updated_sgt": "2026-12-03 06:26 SGT",
-    "nav_change_pct": 1.4,
-    "spy_change_pct": -0.03,
-    "vs_spy_pct": 1.43,
+    "date": "2026-12-03",
+    "updated_sgt": "2026-12-04 09:45 SGT",
+    "nav_change_pct": null,
+    "spy_change_pct": null,
+    "vs_spy_pct": null,
     "bullets": [
-      "\u82af\u7247\u80a1\u4eca\u65e5\u5927\u6da8\u53cd\u6620\u5e02\u573a\u5bf9\u534a\u5bfc\u4f53\u884c\u4e1a\u57fa\u672c\u9762\u7684\u4e50\u89c2\u9884\u671f\uff0c12\u6708\u5f00\u76d8\u4ee5\u6765\u7684\u5f3a\u52b2\u8868\u73b0\u6697\u793a\u6295\u8d44\u8005\u8ba4\u4e3a\u5f53\u524d\u56de\u8c03\u5df2\u5145\u5206\u6d88\u5316\u60b2\u89c2\u9884\u671f\uff0c\u6fc0\u53d1\u4e86\u5bf9\u79d1\u6280\u677f\u5757\u7684\u53cd\u5f39\u9700\u6c42\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\uff09",
-      "\u82f1\u4f1f\u8fbe\u4f5c\u4e3a\u82af\u7247\u677f\u5757\u7684\u6743\u91cd\u4e4b\u738b\uff0c\u5176\u80a1\u4ef7\u8d70\u52bf\u5bf9\u6574\u4e2a\u677f\u5757\u7684\u60c5\u7eea\u5f71\u54cd\u5de8\u5927\uff0c\u4eca\u65e5\u5e02\u573a\u53ef\u80fd\u5728CEO\u56fd\u4f1a\u542c\u8bc1\u524d\u540e\u7684\u6ce2\u52a8\u4e2d\u5bfb\u627e\u5230\u79ef\u6781\u4fe1\u53f7\uff0c\u4f7f\u5f97\u82af\u7247\u76f8\u5173\u6807\u7684\u83b7\u5f97\u8d44\u91d1\u9752\u7750\u3002\uff08[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\u3001[Huang Capitol Hill Show Trig\u2026](https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html)\uff09",
-      "\u7b56\u7565\u51c0\u503c\u76f8\u6bd4SPY\u9ad8\u51fa1.43%\u7684\u8d85\u989d\u6536\u76ca\u4e3b\u8981\u6765\u81ea\u4e8e\u79d1\u6280\u677f\u5757\u6301\u4ed3\u4e2dPCTY\uff08+4.6%\uff0c\u8d21\u732e+$330\uff09\u548c\u975e\u79d1\u6280\u7c7b\u91cd\u4ed3IBN\uff08+2.7%\uff0c\u8d21\u732e+$217\uff09\u3001ROIV\uff08+3.3%\uff0c\u8d21\u732e+$247\uff09\u7684\u5f3a\u52bf\u8868\u73b0\uff0c\u8fd9\u4e9b\u6807\u7684\u7684\u6da8\u5e45\u8fdc\u8d85\u5927\u76d8\u8dcc\u5e45\uff0c\u5b8c\u5168\u62b5\u6d88\u4e86ANF\uff08-2.2%\uff0c\u8d21\u732e-$175\uff09\u7684\u4e0b\u8dcc\u62d6\u7d2f\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\u3001[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\uff09",
-      "\u7531\u4e8e\u7b56\u7565\u91cd\u4ed3Technology\u677f\u5757\u800cSPY\u4f5c\u4e3a\u5927\u76d8\u6307\u6570\u6743\u91cd\u5747\u8861\u5206\u6563\uff0c\u7b56\u7565\u4e2d\u7684PCTY\u7b49\u79d1\u6280\u7c7b\u4e2a\u80a1\u7684\u7206\u53d1\u6027\u6da8\u5e45\u5728SPY\u4e2d\u7684\u6743\u91cd\u5360\u6bd4\u76f8\u5bf9\u8f83\u5c0f\uff0c\u5bfc\u81f4\u7b56\u7565\u7684\u6da8\u5e45\u88ab\u8fd9\u4e9b\u9ad8beta\u6301\u4ed3\u663e\u8457\u653e\u5927\uff0c\u4ece\u800c\u4ea7\u751f\u4e86\u76f8\u5bf9\u4e8eSPY\u7684\u6b63\u5411\u504f\u5dee\u3002\uff08[Chip Stocks Just Had Their B\u2026](https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/)\u3001[SMH vs. SOXX: Nvidia is the \u2026](https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/)\uff09"
+      "📊 2026-12-03 收盘数据尚未获取到，正在持续重试，获取成功后将自动更新。"
     ],
-    "news": [
-      {
-        "title": "Chip Stocks Just Had Their Best Start to December Since 1997",
-        "url": "https://247wallst.com/investing/2026/12/02/chip-stocks-just-had-their-best-start-to-december-since-1997/"
-      },
-      {
-        "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
-        "url": "https://www.fool.com/investing/2026/12/02/smh-vs-soxx-nvidia-is-tiebreaker-right-now/"
-      },
-      {
-        "title": "Own AMD? Watch Chip Stocks, Not Nvidia",
-        "url": "https://www.trefis.com/stock/amd/articles/630416/own-amd-watch-chip-stocks-not-nvidia/2026-12-02"
-      },
-      {
-        "title": "Taiwan Semiconductor is Down 10% in 6 Months: This Wall Street Desk Says 165% Gains to Come",
-        "url": "https://247wallst.com/investing/2026/12/02/taiwan-semiconductor-is-down-10-in-6-months-this-wall-street-desk-says-165-gains-to-come/"
-      },
-      {
-        "title": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
-        "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html"
-      }
-    ]
+    "news": [],
+    "data_pending": true
   },
-  "last_no_op_utc": "2026-12-03T08:24:10Z",
+  "last_no_op_utc": "2026-12-04T01:45:06Z",
   "download_log": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "attempts": [
       {
-        "time_sgt": "2026-12-03 06:26 SGT",
-        "type": "main_download",
-        "status": "success",
-        "total": 2079,
-        "success": 2079,
-        "cumulative_success": 2079,
+        "time_sgt": "2026-12-04 09:45 SGT",
+        "type": "main_probe",
+        "status": "no_data",
+        "success": 0,
         "failed": 0,
-        "next_retry_sgt": null,
+        "attempt": 1,
+        "next_retry_sgt": "2026-12-04 10:30 SGT",
         "seq": 1
       }
     ],
     "holiday": null
+  },
+  "no_data_probe": {
+    "date": "2026-12-03",
+    "attempt": 2,
+    "next_retry_utc": "2026-12-04T02:30:00Z",
+    "next_retry_sgt": "2026-12-04 10:30 SGT"
   }
 }
