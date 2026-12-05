@@ -21533,19 +21533,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2114,
-    "yf_downloadable": 2081,
-    "yf_unavailable_in_pool": 33,
-    "total_active": 2960,
-    "total_delisted": 1517,
-    "updated_utc": "2026-12-04T15:27:24Z"
+    "tiingo_eligible": 2121,
+    "yf_downloadable": 2087,
+    "yf_unavailable_in_pool": 34,
+    "total_active": 2970,
+    "total_delisted": 1507,
+    "updated_utc": "2026-12-05T03:51:04Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21646,7 +21646,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-04T11:17:32Z",
+  "tiingo_universe_synced_utc": "2026-12-05T03:51:04Z",
   "daily_summary": {
     "date": "2026-12-03",
     "updated_sgt": "2026-12-04 23:27 SGT",
@@ -21654,10 +21654,10 @@
     "spy_change_pct": 0.04,
     "vs_spy_pct": -0.48,
     "bullets": [
-      "Healthcare板块今日下跌的核心在于市场对该板块增长前景的担忧加剧，包括Medicare价格管制压力和专利悬崖风险等结构性威胁，这些长期风险在市场情绪波动时容易被重新定价。（[3 Healthcare Dividend Stocks…](https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/)）",
-      "Gilead Sciences作为策略的重仓Healthcare标的，尽管过去一年跑赢纳斯达克且分析师看好，但其即将发布的肿瘤治疗临床数据面临被竞品Carvykti压制的风险，市场对其新产品线能否维持增长动力持谨慎态度。（[Gilead's Cancer-Treatment Da…](https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html)、[Is Gilead Sciences Stock Out…](https://www.barchart.com/story/news/9118225/is-gilead-sciences-stock-outperforming-the-nasdaq)）",
-      "策略净值相对SPY出现-0.48%的负偏差，主要源于重仓Healthcare板块（GILD、ONC等）整体承压，而SPY中权重较大的科技类持仓（如ROKU、MSI等）相对抗跌，导致策略的行业集中度劣势被放大。（[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-afternoon-205615885.html)）",
-      "Healthcare板块个股间的分化压力也加剧了下跌，虽然Merck、Johnson & Johnson等高股息个股看似便宜，但在经济预期走弱的背景下，市场转向规避高现金流消耗且面临专利悬崖的标的，这反映出投资者对整个板块盈利可持续性的担忧。（[How Many Shares of Johnson &…](https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-gilead-sciences-or-merck-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-8ccg74gg)、[3 Healthcare Dividend Stocks…](https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/)）"
+      "Healthcare\u677f\u5757\u4eca\u65e5\u4e0b\u8dcc\u7684\u6838\u5fc3\u5728\u4e8e\u5e02\u573a\u5bf9\u8be5\u677f\u5757\u589e\u957f\u524d\u666f\u7684\u62c5\u5fe7\u52a0\u5267\uff0c\u5305\u62ecMedicare\u4ef7\u683c\u7ba1\u5236\u538b\u529b\u548c\u4e13\u5229\u60ac\u5d16\u98ce\u9669\u7b49\u7ed3\u6784\u6027\u5a01\u80c1\uff0c\u8fd9\u4e9b\u957f\u671f\u98ce\u9669\u5728\u5e02\u573a\u60c5\u7eea\u6ce2\u52a8\u65f6\u5bb9\u6613\u88ab\u91cd\u65b0\u5b9a\u4ef7\u3002\uff08[3 Healthcare Dividend Stocks\u2026](https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/)\uff09",
+      "Gilead Sciences\u4f5c\u4e3a\u7b56\u7565\u7684\u91cd\u4ed3Healthcare\u6807\u7684\uff0c\u5c3d\u7ba1\u8fc7\u53bb\u4e00\u5e74\u8dd1\u8d62\u7eb3\u65af\u8fbe\u514b\u4e14\u5206\u6790\u5e08\u770b\u597d\uff0c\u4f46\u5176\u5373\u5c06\u53d1\u5e03\u7684\u80bf\u7624\u6cbb\u7597\u4e34\u5e8a\u6570\u636e\u9762\u4e34\u88ab\u7ade\u54c1Carvykti\u538b\u5236\u7684\u98ce\u9669\uff0c\u5e02\u573a\u5bf9\u5176\u65b0\u4ea7\u54c1\u7ebf\u80fd\u5426\u7ef4\u6301\u589e\u957f\u52a8\u529b\u6301\u8c28\u614e\u6001\u5ea6\u3002\uff08[Gilead's Cancer-Treatment Da\u2026](https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html)\u3001[Is Gilead Sciences Stock Out\u2026](https://www.barchart.com/story/news/9118225/is-gilead-sciences-stock-outperforming-the-nasdaq)\uff09",
+      "\u7b56\u7565\u51c0\u503c\u76f8\u5bf9SPY\u51fa\u73b0-0.48%\u7684\u8d1f\u504f\u5dee\uff0c\u4e3b\u8981\u6e90\u4e8e\u91cd\u4ed3Healthcare\u677f\u5757\uff08GILD\u3001ONC\u7b49\uff09\u6574\u4f53\u627f\u538b\uff0c\u800cSPY\u4e2d\u6743\u91cd\u8f83\u5927\u7684\u79d1\u6280\u7c7b\u6301\u4ed3\uff08\u5982ROKU\u3001MSI\u7b49\uff09\u76f8\u5bf9\u6297\u8dcc\uff0c\u5bfc\u81f4\u7b56\u7565\u7684\u884c\u4e1a\u96c6\u4e2d\u5ea6\u52a3\u52bf\u88ab\u653e\u5927\u3002\uff08[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-fall-afternoon-205615885.html)\uff09",
+      "Healthcare\u677f\u5757\u4e2a\u80a1\u95f4\u7684\u5206\u5316\u538b\u529b\u4e5f\u52a0\u5267\u4e86\u4e0b\u8dcc\uff0c\u867d\u7136Merck\u3001Johnson & Johnson\u7b49\u9ad8\u80a1\u606f\u4e2a\u80a1\u770b\u4f3c\u4fbf\u5b9c\uff0c\u4f46\u5728\u7ecf\u6d4e\u9884\u671f\u8d70\u5f31\u7684\u80cc\u666f\u4e0b\uff0c\u5e02\u573a\u8f6c\u5411\u89c4\u907f\u9ad8\u73b0\u91d1\u6d41\u6d88\u8017\u4e14\u9762\u4e34\u4e13\u5229\u60ac\u5d16\u7684\u6807\u7684\uff0c\u8fd9\u53cd\u6620\u51fa\u6295\u8d44\u8005\u5bf9\u6574\u4e2a\u677f\u5757\u76c8\u5229\u53ef\u6301\u7eed\u6027\u7684\u62c5\u5fe7\u3002\uff08[How Many Shares of Johnson &\u2026](https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-gilead-sciences-or-merck-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261203-8ccg74gg)\u3001[3 Healthcare Dividend Stocks\u2026](https://247wallst.com/investing/2026/12/03/3-healthcare-dividend-stocks-built-around-products-patients-need-in-any-economy/)\uff09"
     ],
     "news": [
       {
@@ -21702,7 +21702,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 2
       }
     ],
