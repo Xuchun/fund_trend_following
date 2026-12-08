@@ -21544,19 +21544,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2121,
-    "yf_downloadable": 2087,
-    "yf_unavailable_in_pool": 34,
-    "total_active": 2970,
-    "total_delisted": 1507,
-    "updated_utc": "2026-12-05T08:47:44Z"
+    "tiingo_eligible": 2118,
+    "yf_downloadable": 2085,
+    "yf_unavailable_in_pool": 33,
+    "total_active": 2959,
+    "total_delisted": 1518,
+    "updated_utc": "2026-12-08T07:53:00Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21657,7 +21657,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-05T03:51:04Z",
+  "tiingo_universe_synced_utc": "2026-12-08T07:53:00Z",
   "daily_summary": {
     "date": "2026-12-04",
     "updated_sgt": "2026-12-05 16:47 SGT",
@@ -21665,10 +21665,10 @@
     "spy_change_pct": -1.5,
     "vs_spy_pct": 2.49,
     "bullets": [
-      "Healthcare 板块今日上涨的核心驱动是特定公司的利好事件催化和估值重估，而非整体板块情绪改善，ONC 因魁北克 TEVIMBRA 报销决定而获得实质性利空消除，激发了投资者对其长期现金流的重新定价 （[BeOne Medicines (ONC) Could …](https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html)）。",
-      "策略持仓中的 ONC（+2.8%，贡献 $+220）和 ARGX（-0.6%，贡献 $-45）在同一 Healthcare 板块内表现分化，说明当日板块上涨并非来自系统性因子，而是个股基本面驱动，这使得重仓 Healthcare 的策略受益于选股能力而偏离大盘 （[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-204530613.html)、[BeOne Medicines (ONC) Could …](https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html)）。",
-      "真正拉开策略与 SPY 分歧的是非 Healthcare 标的的超预期表现：ANF（+3.4%，贡献 $+251）和 VRSN（+3.3%，贡献 $+271）的涨幅远超 SPY 大幅下跌（-1.50%）的背景，这两只股票的个股驱动力抵消了 EL（-1.8%，贡献 $-134）的拖累，最终使策略实现 +2.49% 的正偏差 （[Sector Update: Healthcare St…](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-204530613.html)）。",
-      "Healthcare 板块的结构性上涨（ONC 单个利好事件）与策略超额收益的真实源头（ANF 和 VRSN 的强势表现）存在逻辑错位，说明策略净值的强劲表现主要归功于对消费和科技等非核心板块标的的精准选择，而非 Healthcare 板块配置带来的收益 ["
+      "Healthcare \u677f\u5757\u4eca\u65e5\u4e0a\u6da8\u7684\u6838\u5fc3\u9a71\u52a8\u662f\u7279\u5b9a\u516c\u53f8\u7684\u5229\u597d\u4e8b\u4ef6\u50ac\u5316\u548c\u4f30\u503c\u91cd\u4f30\uff0c\u800c\u975e\u6574\u4f53\u677f\u5757\u60c5\u7eea\u6539\u5584\uff0cONC \u56e0\u9b41\u5317\u514b TEVIMBRA \u62a5\u9500\u51b3\u5b9a\u800c\u83b7\u5f97\u5b9e\u8d28\u6027\u5229\u7a7a\u6d88\u9664\uff0c\u6fc0\u53d1\u4e86\u6295\u8d44\u8005\u5bf9\u5176\u957f\u671f\u73b0\u91d1\u6d41\u7684\u91cd\u65b0\u5b9a\u4ef7 \uff08[BeOne Medicines (ONC) Could \u2026](https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html)\uff09\u3002",
+      "\u7b56\u7565\u6301\u4ed3\u4e2d\u7684 ONC\uff08+2.8%\uff0c\u8d21\u732e $+220\uff09\u548c ARGX\uff08-0.6%\uff0c\u8d21\u732e $-45\uff09\u5728\u540c\u4e00 Healthcare \u677f\u5757\u5185\u8868\u73b0\u5206\u5316\uff0c\u8bf4\u660e\u5f53\u65e5\u677f\u5757\u4e0a\u6da8\u5e76\u975e\u6765\u81ea\u7cfb\u7edf\u6027\u56e0\u5b50\uff0c\u800c\u662f\u4e2a\u80a1\u57fa\u672c\u9762\u9a71\u52a8\uff0c\u8fd9\u4f7f\u5f97\u91cd\u4ed3 Healthcare \u7684\u7b56\u7565\u53d7\u76ca\u4e8e\u9009\u80a1\u80fd\u529b\u800c\u504f\u79bb\u5927\u76d8 \uff08[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-204530613.html)\u3001[BeOne Medicines (ONC) Could \u2026](https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html)\uff09\u3002",
+      "\u771f\u6b63\u62c9\u5f00\u7b56\u7565\u4e0e SPY \u5206\u6b67\u7684\u662f\u975e Healthcare \u6807\u7684\u7684\u8d85\u9884\u671f\u8868\u73b0\uff1aANF\uff08+3.4%\uff0c\u8d21\u732e $+251\uff09\u548c VRSN\uff08+3.3%\uff0c\u8d21\u732e $+271\uff09\u7684\u6da8\u5e45\u8fdc\u8d85 SPY \u5927\u5e45\u4e0b\u8dcc\uff08-1.50%\uff09\u7684\u80cc\u666f\uff0c\u8fd9\u4e24\u53ea\u80a1\u7968\u7684\u4e2a\u80a1\u9a71\u52a8\u529b\u62b5\u6d88\u4e86 EL\uff08-1.8%\uff0c\u8d21\u732e $-134\uff09\u7684\u62d6\u7d2f\uff0c\u6700\u7ec8\u4f7f\u7b56\u7565\u5b9e\u73b0 +2.49% \u7684\u6b63\u504f\u5dee \uff08[Sector Update: Healthcare St\u2026](https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-gain-afternoon-204530613.html)\uff09\u3002",
+      "Healthcare \u677f\u5757\u7684\u7ed3\u6784\u6027\u4e0a\u6da8\uff08ONC \u5355\u4e2a\u5229\u597d\u4e8b\u4ef6\uff09\u4e0e\u7b56\u7565\u8d85\u989d\u6536\u76ca\u7684\u771f\u5b9e\u6e90\u5934\uff08ANF \u548c VRSN \u7684\u5f3a\u52bf\u8868\u73b0\uff09\u5b58\u5728\u903b\u8f91\u9519\u4f4d\uff0c\u8bf4\u660e\u7b56\u7565\u51c0\u503c\u7684\u5f3a\u52b2\u8868\u73b0\u4e3b\u8981\u5f52\u529f\u4e8e\u5bf9\u6d88\u8d39\u548c\u79d1\u6280\u7b49\u975e\u6838\u5fc3\u677f\u5757\u6807\u7684\u7684\u7cbe\u51c6\u9009\u62e9\uff0c\u800c\u975e Healthcare \u677f\u5757\u914d\u7f6e\u5e26\u6765\u7684\u6536\u76ca ["
     ],
     "news": [
       {
@@ -21680,7 +21680,7 @@
         "url": "https://www.kiplinger.com/investing/top-buy-and-hold-investments-to-manage-market-volatility"
       },
       {
-        "title": "BeOne Medicines (ONC) Could Be 4% Undervalued Following Québec TEVIMBRA Reimbursement",
+        "title": "BeOne Medicines (ONC) Could Be 4% Undervalued Following Qu\u00e9bec TEVIMBRA Reimbursement",
         "url": "https://finance.yahoo.com/healthcare/articles/beone-medicines-onc-could-4-022122002.html"
       },
       {
@@ -21713,7 +21713,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 2
       }
     ],
