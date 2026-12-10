@@ -21666,19 +21666,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2117,
-    "yf_downloadable": 2084,
-    "yf_unavailable_in_pool": 33,
-    "total_active": 2962,
-    "total_delisted": 1515,
-    "updated_utc": "2026-12-09T21:52:07Z"
+    "tiingo_eligible": 2124,
+    "yf_downloadable": 2093,
+    "yf_unavailable_in_pool": 31,
+    "total_active": 2972,
+    "total_delisted": 1505,
+    "updated_utc": "2026-12-10T10:50:10Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21779,7 +21779,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-09T07:10:20Z",
+  "tiingo_universe_synced_utc": "2026-12-10T10:50:10Z",
   "daily_summary": {
     "date": "2026-12-09",
     "updated_sgt": "2026-12-10 05:52 SGT",
@@ -21787,10 +21787,10 @@
     "spy_change_pct": 0.05,
     "vs_spy_pct": -0.76,
     "bullets": [
-      "ANF作为Consumer Cyclical的重仓，因盈利可持续性隐忧而领跌：虽然公司提升了全年指引，但关键问题在于当前收益增长过度依赖即将消退的关税退款一次性收益，一旦这部分临时性利好消失，利润增速面临显著下行压力，市场对此的担忧导致ANF暴跌2.8%。（[ANF Lifts Its 2026 Outlook. …](https://finance.yahoo.com/markets/stocks/articles/anf-lifts-2026-outlook-growth-142400221.html)、[Is ANF Worth Buying as Its V…](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)、[ANF Gains 16.6% in 1 Month. …](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)）",
-      "消费周期板块的周期性属性在宏观风险信号面前凸显：从新闻中可看出ANF面临国际盈利能力风险和运费成本上升等结构性压力，而当前市场普遍担忧经济增长动能，周期类消费股因此遭到重创，不仅ANF跌2.8%，SN也跌2.4%，这两只Consumer Cyclical重仓合计拖累净值391美元。（[Is ANF Worth Buying as Its V…](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)、[ANF Gains 16.6% in 1 Month. …](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)）",
-      "策略净值-0.70%vs SPY +0.05%形成-0.76%偏差的核心原因是Consumer Cyclical板块重仓超配与科技板块权重不足的结构失衡：当大盘温和上涨但板块分化时，策略因ANF(-2.8%)和SN(-2.4%)等核心持仓大幅跑输而无法追上SPY的涨幅，同时Technology中的VRSN仅跌1.2%、Healthcare中ARGX和TFX反而上涨，进一步拉大了相对收益差距。（[ANF Lifts Its 2026 Outlook. …](https://finance.yahoo.com/markets/stocks/articles/anf-lifts-2026-outlook-growth-142400221.html)、[Is ANF Worth Buying as Its V…](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)、[ANF Gains 16.6% in 1 Month. …](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)）",
-      "新闻中反复警示的\"临时性边际效益褪去\"主题引发了市场对周期消费估值的重估：即便ANF一个月"
+      "ANF\u4f5c\u4e3aConsumer Cyclical\u7684\u91cd\u4ed3\uff0c\u56e0\u76c8\u5229\u53ef\u6301\u7eed\u6027\u9690\u5fe7\u800c\u9886\u8dcc\uff1a\u867d\u7136\u516c\u53f8\u63d0\u5347\u4e86\u5168\u5e74\u6307\u5f15\uff0c\u4f46\u5173\u952e\u95ee\u9898\u5728\u4e8e\u5f53\u524d\u6536\u76ca\u589e\u957f\u8fc7\u5ea6\u4f9d\u8d56\u5373\u5c06\u6d88\u9000\u7684\u5173\u7a0e\u9000\u6b3e\u4e00\u6b21\u6027\u6536\u76ca\uff0c\u4e00\u65e6\u8fd9\u90e8\u5206\u4e34\u65f6\u6027\u5229\u597d\u6d88\u5931\uff0c\u5229\u6da6\u589e\u901f\u9762\u4e34\u663e\u8457\u4e0b\u884c\u538b\u529b\uff0c\u5e02\u573a\u5bf9\u6b64\u7684\u62c5\u5fe7\u5bfc\u81f4ANF\u66b4\u8dcc2.8%\u3002\uff08[ANF Lifts Its 2026 Outlook. \u2026](https://finance.yahoo.com/markets/stocks/articles/anf-lifts-2026-outlook-growth-142400221.html)\u3001[Is ANF Worth Buying as Its V\u2026](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)\u3001[ANF Gains 16.6% in 1 Month. \u2026](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)\uff09",
+      "\u6d88\u8d39\u5468\u671f\u677f\u5757\u7684\u5468\u671f\u6027\u5c5e\u6027\u5728\u5b8f\u89c2\u98ce\u9669\u4fe1\u53f7\u9762\u524d\u51f8\u663e\uff1a\u4ece\u65b0\u95fb\u4e2d\u53ef\u770b\u51faANF\u9762\u4e34\u56fd\u9645\u76c8\u5229\u80fd\u529b\u98ce\u9669\u548c\u8fd0\u8d39\u6210\u672c\u4e0a\u5347\u7b49\u7ed3\u6784\u6027\u538b\u529b\uff0c\u800c\u5f53\u524d\u5e02\u573a\u666e\u904d\u62c5\u5fe7\u7ecf\u6d4e\u589e\u957f\u52a8\u80fd\uff0c\u5468\u671f\u7c7b\u6d88\u8d39\u80a1\u56e0\u6b64\u906d\u5230\u91cd\u521b\uff0c\u4e0d\u4ec5ANF\u8dcc2.8%\uff0cSN\u4e5f\u8dcc2.4%\uff0c\u8fd9\u4e24\u53eaConsumer Cyclical\u91cd\u4ed3\u5408\u8ba1\u62d6\u7d2f\u51c0\u503c391\u7f8e\u5143\u3002\uff08[Is ANF Worth Buying as Its V\u2026](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)\u3001[ANF Gains 16.6% in 1 Month. \u2026](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)\uff09",
+      "\u7b56\u7565\u51c0\u503c-0.70%vs SPY +0.05%\u5f62\u6210-0.76%\u504f\u5dee\u7684\u6838\u5fc3\u539f\u56e0\u662fConsumer Cyclical\u677f\u5757\u91cd\u4ed3\u8d85\u914d\u4e0e\u79d1\u6280\u677f\u5757\u6743\u91cd\u4e0d\u8db3\u7684\u7ed3\u6784\u5931\u8861\uff1a\u5f53\u5927\u76d8\u6e29\u548c\u4e0a\u6da8\u4f46\u677f\u5757\u5206\u5316\u65f6\uff0c\u7b56\u7565\u56e0ANF(-2.8%)\u548cSN(-2.4%)\u7b49\u6838\u5fc3\u6301\u4ed3\u5927\u5e45\u8dd1\u8f93\u800c\u65e0\u6cd5\u8ffd\u4e0aSPY\u7684\u6da8\u5e45\uff0c\u540c\u65f6Technology\u4e2d\u7684VRSN\u4ec5\u8dcc1.2%\u3001Healthcare\u4e2dARGX\u548cTFX\u53cd\u800c\u4e0a\u6da8\uff0c\u8fdb\u4e00\u6b65\u62c9\u5927\u4e86\u76f8\u5bf9\u6536\u76ca\u5dee\u8ddd\u3002\uff08[ANF Lifts Its 2026 Outlook. \u2026](https://finance.yahoo.com/markets/stocks/articles/anf-lifts-2026-outlook-growth-142400221.html)\u3001[Is ANF Worth Buying as Its V\u2026](https://finance.yahoo.com/markets/stocks/articles/anf-worth-buying-valuation-discount-142300028.html)\u3001[ANF Gains 16.6% in 1 Month. \u2026](https://finance.yahoo.com/markets/stocks/articles/anf-gains-16-6-1-142300485.html)\uff09",
+      "\u65b0\u95fb\u4e2d\u53cd\u590d\u8b66\u793a\u7684\"\u4e34\u65f6\u6027\u8fb9\u9645\u6548\u76ca\u892a\u53bb\"\u4e3b\u9898\u5f15\u53d1\u4e86\u5e02\u573a\u5bf9\u5468\u671f\u6d88\u8d39\u4f30\u503c\u7684\u91cd\u4f30\uff1a\u5373\u4fbfANF\u4e00\u4e2a\u6708"
     ],
     "news": [
       {
@@ -21831,7 +21831,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 2
       }
     ],
