@@ -21734,19 +21734,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2124,
-    "yf_downloadable": 2093,
-    "yf_unavailable_in_pool": 31,
-    "total_active": 2972,
-    "total_delisted": 1505,
-    "updated_utc": "2026-12-10T23:38:16Z"
+    "tiingo_eligible": 2122,
+    "yf_downloadable": 2090,
+    "yf_unavailable_in_pool": 32,
+    "total_active": 2960,
+    "total_delisted": 1517,
+    "updated_utc": "2026-12-11T11:47:47Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21847,7 +21847,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-10T10:50:10Z",
+  "tiingo_universe_synced_utc": "2026-12-11T11:47:47Z",
   "daily_summary": {
     "date": "2026-12-10",
     "updated_sgt": "2026-12-11 07:38 SGT",
@@ -21855,10 +21855,10 @@
     "spy_change_pct": -2.93,
     "vs_spy_pct": 1.34,
     "bullets": [
-      "Consumer Cyclical板块中的部分个股（如ANF）今日逆势上涨2.1%，反映出市场对零售企业长期价值的重新认可，特别是在过去十年表现突出的公司仍被看好持续增长潜力。（[1 Growth Stock Up 43% This Y…](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）",
-      "策略净值跑赢SPY 1.34%的主要原因是重仓的Consumer Cyclical板块个股ANF表现抗跌（+2.1%），而SPY整体下跌2.93%时，该板块相对抗跌的特性帮助策略降低了跌幅。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)、[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）",
-      "策略的净值下跌1.59%相对温和，远好于SPY的2.93%跌幅，这种差异的核心驱动是持仓中非Consumer Cyclical的Healthcare板块标的（ROIV、ARGX、TFX、ONC、SGRY合计造成-1,081元亏损）跌幅较大，但这些跌幅被Consumer Cyclical中ANF的强势表现（+152元）部分对冲。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)、[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)）",
-      "尽管Consumer Cyclical板块整体面临零售成本压力和库存挑战，但市场对该板块中优质公司的选择性上涨反映出\"强者恒强\"的分化格局，这正好与策略重仓该板块的配置优势相符，从而抵消了大盘整体下跌的压力。（[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)、[1 Growth Stock Up 43% This Y…](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）"
+      "Consumer Cyclical\u677f\u5757\u4e2d\u7684\u90e8\u5206\u4e2a\u80a1\uff08\u5982ANF\uff09\u4eca\u65e5\u9006\u52bf\u4e0a\u6da82.1%\uff0c\u53cd\u6620\u51fa\u5e02\u573a\u5bf9\u96f6\u552e\u4f01\u4e1a\u957f\u671f\u4ef7\u503c\u7684\u91cd\u65b0\u8ba4\u53ef\uff0c\u7279\u522b\u662f\u5728\u8fc7\u53bb\u5341\u5e74\u8868\u73b0\u7a81\u51fa\u7684\u516c\u53f8\u4ecd\u88ab\u770b\u597d\u6301\u7eed\u589e\u957f\u6f5c\u529b\u3002\uff08[1 Growth Stock Up 43% This Y\u2026](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)\u3001[If You Invested $1000 in Abe\u2026](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)\uff09",
+      "\u7b56\u7565\u51c0\u503c\u8dd1\u8d62SPY 1.34%\u7684\u4e3b\u8981\u539f\u56e0\u662f\u91cd\u4ed3\u7684Consumer Cyclical\u677f\u5757\u4e2a\u80a1ANF\u8868\u73b0\u6297\u8dcc\uff08+2.1%\uff09\uff0c\u800cSPY\u6574\u4f53\u4e0b\u8dcc2.93%\u65f6\uff0c\u8be5\u677f\u5757\u76f8\u5bf9\u6297\u8dcc\u7684\u7279\u6027\u5e2e\u52a9\u7b56\u7565\u964d\u4f4e\u4e86\u8dcc\u5e45\u3002\uff08[Sector Update: Consumer Stoc\u2026](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)\u3001[Dillard's Hits Near 52-Week \u2026](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)\u3001[If You Invested $1000 in Abe\u2026](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)\uff09",
+      "\u7b56\u7565\u7684\u51c0\u503c\u4e0b\u8dcc1.59%\u76f8\u5bf9\u6e29\u548c\uff0c\u8fdc\u597d\u4e8eSPY\u76842.93%\u8dcc\u5e45\uff0c\u8fd9\u79cd\u5dee\u5f02\u7684\u6838\u5fc3\u9a71\u52a8\u662f\u6301\u4ed3\u4e2d\u975eConsumer Cyclical\u7684Healthcare\u677f\u5757\u6807\u7684\uff08ROIV\u3001ARGX\u3001TFX\u3001ONC\u3001SGRY\u5408\u8ba1\u9020\u6210-1,081\u5143\u4e8f\u635f\uff09\u8dcc\u5e45\u8f83\u5927\uff0c\u4f46\u8fd9\u4e9b\u8dcc\u5e45\u88abConsumer Cyclical\u4e2dANF\u7684\u5f3a\u52bf\u8868\u73b0\uff08+152\u5143\uff09\u90e8\u5206\u5bf9\u51b2\u3002\uff08[Sector Update: Consumer Stoc\u2026](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)\u3001[Dillard's Hits Near 52-Week \u2026](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)\uff09",
+      "\u5c3d\u7ba1Consumer Cyclical\u677f\u5757\u6574\u4f53\u9762\u4e34\u96f6\u552e\u6210\u672c\u538b\u529b\u548c\u5e93\u5b58\u6311\u6218\uff0c\u4f46\u5e02\u573a\u5bf9\u8be5\u677f\u5757\u4e2d\u4f18\u8d28\u516c\u53f8\u7684\u9009\u62e9\u6027\u4e0a\u6da8\u53cd\u6620\u51fa\"\u5f3a\u8005\u6052\u5f3a\"\u7684\u5206\u5316\u683c\u5c40\uff0c\u8fd9\u6b63\u597d\u4e0e\u7b56\u7565\u91cd\u4ed3\u8be5\u677f\u5757\u7684\u914d\u7f6e\u4f18\u52bf\u76f8\u7b26\uff0c\u4ece\u800c\u62b5\u6d88\u4e86\u5927\u76d8\u6574\u4f53\u4e0b\u8dcc\u7684\u538b\u529b\u3002\uff08[Dillard's Hits Near 52-Week \u2026](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)\u3001[1 Growth Stock Up 43% This Y\u2026](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)\u3001[If You Invested $1000 in Abe\u2026](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)\uff09"
     ],
     "news": [
       {
@@ -21899,7 +21899,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 2
       }
     ],
