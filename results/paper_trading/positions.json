@@ -4,8 +4,8 @@
   "start_date": "2026-06-19",
   "live_start_date": "2026-07-01",
   "initial_nav": 200000.0,
-  "last_update_date": "2026-12-10",
-  "cash": 10757.764549881374,
+  "last_update_date": "2026-12-11",
+  "cash": 17662.90967456969,
   "positions": [
     {
       "ticker": "REGN",
@@ -17,13 +17,13 @@
       "entry_price": 928.1472,
       "shares": 8,
       "stop_loss": 877.8458,
-      "trail_stop": 985.148533,
+      "trail_stop": 985.619109,
       "highest_high": 1068.0,
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1035.6,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 1041.1,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -43,8 +43,8 @@
       "lowest_low": 164.0,
       "atr_at_entry": 4.2481,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 169.39,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 166.23,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -64,8 +64,8 @@
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 321.97,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 324.75,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -106,8 +106,8 @@
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 544.66,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 549.02,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -127,8 +127,8 @@
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 37.03,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 37.38,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Financial Services"
@@ -148,8 +148,8 @@
       "lowest_low": 385.0,
       "atr_at_entry": 12.7293,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 439.79,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 445.8,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.22,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -164,13 +164,13 @@
       "entry_price": 26.7367,
       "shares": 285,
       "stop_loss": 25.0669,
-      "trail_stop": 25.494053,
+      "trail_stop": 25.554851,
       "highest_high": 27.07,
       "lowest_low": 25.695,
       "atr_at_entry": 0.8349,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 25.83,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 25.76,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.29,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -190,8 +190,8 @@
       "lowest_low": 170.865,
       "atr_at_entry": 5.7708,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 182.64,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 180.05,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.24,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -206,13 +206,13 @@
       "entry_price": 171.5113,
       "shares": 44,
       "stop_loss": 165.2019,
-      "trail_stop": 169.944048,
+      "trail_stop": 169.977096,
       "highest_high": 178.24,
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 173.73,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 173.06,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Defensive"
@@ -232,8 +232,8 @@
       "lowest_low": 157.5,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 163.51,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 166.98,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -253,8 +253,8 @@
       "lowest_low": 43.16,
       "atr_at_entry": 1.5333,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 43.25,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 43.69,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.24,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -269,13 +269,13 @@
       "entry_price": 128.158,
       "shares": 58,
       "stop_loss": 122.3952,
-      "trail_stop": 125.961275,
+      "trail_stop": 126.02696,
       "highest_high": 133.86,
       "lowest_low": 128.03,
       "atr_at_entry": 2.8814,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 132.41,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 131.7,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Communication Services"
@@ -290,13 +290,13 @@
       "entry_price": 45.1351,
       "shares": 83,
       "stop_loss": 42.4833,
-      "trail_stop": 43.058694,
+      "trail_stop": 43.154344,
       "highest_high": 46.94,
-      "lowest_low": 44.135,
+      "lowest_low": 43.68,
       "atr_at_entry": 1.3259,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 44.35,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 43.99,
+      "last_price_date": "2026-12-11",
       "entry_commission": 1.12,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -311,13 +311,13 @@
       "entry_price": 183.8537,
       "shares": 41,
       "stop_loss": 166.2009,
-      "trail_stop": 167.595381,
+      "trail_stop": 167.779613,
       "highest_high": 193.48,
       "lowest_low": 170.55,
       "atr_at_entry": 8.8264,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 178.24,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 178.66,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Cyclical"
@@ -334,35 +334,14 @@
       "stop_loss": 223.0694,
       "trail_stop": 242.802336,
       "highest_high": 269.33,
-      "lowest_low": 239.01,
+      "lowest_low": 236.79,
       "atr_at_entry": 8.5953,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 246.83,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 241.23,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Consumer Cyclical"
-    },
-    {
-      "ticker": "EL",
-      "signal_date": "2026-12-01",
-      "signal_price": 116.46,
-      "signal_strength": 1.004,
-      "entry_date": "2026-12-02",
-      "open_price": 116.43,
-      "entry_price": 116.5464,
-      "shares": 64,
-      "stop_loss": 108.2944,
-      "trail_stop": 107.133076,
-      "highest_high": 118.58,
-      "lowest_low": 106.845,
-      "atr_at_entry": 4.126,
-      "R_at_backtest_end": 0.0,
-      "last_known_price": 107.24,
-      "last_price_date": "2026-12-10",
-      "entry_commission": 2.24,
-      "entry_regime": "BULL",
-      "sector": "Consumer Defensive"
     },
     {
       "ticker": "ARGX",
@@ -376,11 +355,11 @@
       "stop_loss": 1098.9229,
       "trail_stop": 1107.542125,
       "highest_high": 1215.28,
-      "lowest_low": 1142.55,
+      "lowest_low": 1140.73,
       "atr_at_entry": 37.1746,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1145.47,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 1143.4301,
+      "last_price_date": "2026-12-11",
       "entry_commission": 2.11,
       "entry_regime": "BEAR",
       "sector": "Healthcare"
@@ -395,13 +374,13 @@
       "entry_price": 226.4362,
       "shares": 17,
       "stop_loss": 215.2338,
-      "trail_stop": 214.488878,
+      "trail_stop": 214.499715,
       "highest_high": 229.9,
-      "lowest_low": 218.73,
+      "lowest_low": 218.24,
       "atr_at_entry": 5.6012,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 219.05,
-      "last_price_date": "2026-12-10",
+      "last_known_price": 218.49,
+      "last_price_date": "2026-12-11",
       "entry_commission": 1.15,
       "entry_regime": "BEAR",
       "sector": "ETF"
@@ -4251,6 +4230,36 @@
       "holding_days": 21,
       "entry_regime": "BULL",
       "exit_regime": "BEAR"
+    },
+    {
+      "ticker": "EL",
+      "signal_date": "2026-12-01",
+      "signal_price": 116.46,
+      "signal_strength": 1.004,
+      "entry_date": "2026-12-02",
+      "exit_date": "2026-12-11",
+      "open_price": 116.43,
+      "entry_price": 116.5464,
+      "exit_open": 107.66,
+      "exit_price": 107.5523,
+      "shares": 64,
+      "stop_loss": 108.2944,
+      "stop_used": 108.2944,
+      "highest_high": 118.58,
+      "lowest_low": 106.845,
+      "atr_at_entry": 4.126,
+      "stop_distance_pct": 0.070804,
+      "trail_stop_at_exit": 107.133076,
+      "atr_at_exit": 3.9532,
+      "exit_commission": 2.07,
+      "entry_commission": 2.24,
+      "pnl_r": -1.0899,
+      "net_pnl": -579.92,
+      "exit_reason": "stop_loss",
+      "detected_date": "2026-12-10",
+      "holding_days": 9,
+      "entry_regime": "BULL",
+      "exit_regime": "BEAR"
     }
   ],
   "nav_history": [
@@ -4959,28 +4968,55 @@
       "nav": 147966.46,
       "regime": "BEAR",
       "spy_close": 703.5
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 148058.37,
+      "regime": "BEAR",
+      "spy_close": 705.29
     }
   ],
   "pending_exits": [
     {
-      "ticker": "EL",
-      "exit_reason": "stop_loss",
-      "stop_used": 108.2944,
-      "shares": 64,
-      "open_price": 116.43,
-      "entry_price": 116.5464,
+      "ticker": "GILD",
+      "exit_reason": "trailing_stop",
+      "stop_used": 167.2817,
+      "shares": 46,
+      "open_price": 169.85,
+      "entry_price": 170.0199,
+      "entry_date": "2026-11-02",
+      "signal_date": "2026-10-30",
+      "signal_price": 170.68,
+      "signal_strength": 1.0301,
+      "stop_loss": 161.5237,
+      "atr_at_entry": 4.2481,
+      "highest_high": 179.68,
+      "lowest_low": 164.0,
+      "trail_stop_at_exit": 167.281725,
+      "atr_at_exit": 4.1364,
+      "detected_date": "2026-12-11",
+      "entry_commission": 2.35,
+      "entry_regime": "BULL"
+    },
+    {
+      "ticker": "SN",
+      "exit_reason": "trailing_stop",
+      "stop_used": 242.8023,
+      "shares": 31,
+      "open_price": 240.02,
+      "entry_price": 240.26,
       "entry_date": "2026-12-02",
       "signal_date": "2026-12-01",
-      "signal_price": 116.46,
-      "signal_strength": 1.004,
-      "stop_loss": 108.2944,
-      "atr_at_entry": 4.126,
-      "highest_high": 118.58,
-      "lowest_low": 106.845,
-      "trail_stop_at_exit": 107.133076,
-      "atr_at_exit": 3.9532,
-      "detected_date": "2026-12-10",
-      "entry_commission": 2.24,
+      "signal_price": 240.42,
+      "signal_strength": 1.006,
+      "stop_loss": 223.0694,
+      "atr_at_entry": 8.5953,
+      "highest_high": 269.33,
+      "lowest_low": 236.79,
+      "trail_stop_at_exit": 242.802336,
+      "atr_at_exit": 9.0547,
+      "detected_date": "2026-12-11",
+      "entry_commission": 2.23,
       "entry_regime": "BULL"
     }
   ],
@@ -21696,17 +21732,66 @@
       ],
       "candidate_signals": [],
       "entry_signals": []
+    },
+    {
+      "date": "2026-12-11",
+      "regime": "BEAR",
+      "spy_close": 705.29,
+      "n_candidates": 0,
+      "n_entries": 0,
+      "n_executed": 0,
+      "n_exits": 2,
+      "n_raw_breakouts": 0,
+      "n_heat_blocked": 0,
+      "n_cash_blocked": 0,
+      "n_corr_reduced": 0,
+      "n_price_filtered": 0,
+      "n_adv_filtered": 0,
+      "n_breakout_filtered": 0,
+      "n_atr_filtered": 0,
+      "n_stop_dist_filtered": 0,
+      "n_volume_filtered": 0,
+      "n_stale_filtered": 0,
+      "spy_pct_above_sma200": -3.812,
+      "exits_executed": [
+        {
+          "ticker": "EL",
+          "shares": 64,
+          "exit_open": 107.66,
+          "exit_price": 107.5523,
+          "net_pnl": -579.92,
+          "pnl_r": -1.0899,
+          "exit_reason": "stop_loss"
+        }
+      ],
+      "entries_executed": [],
+      "exit_signals": [
+        {
+          "ticker": "GILD",
+          "exit_reason": "trailing_stop",
+          "stop_used": 167.2817,
+          "shares": 46
+        },
+        {
+          "ticker": "SN",
+          "exit_reason": "trailing_stop",
+          "stop_used": 242.8023,
+          "shares": 31
+        }
+      ],
+      "candidate_signals": [],
+      "entry_signals": []
     }
   ],
-  "last_update_utc": "2026-12-10T23:38:07Z",
+  "last_update_utc": "2026-12-11T23:59:04Z",
   "today_signals": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "regime": "BEAR",
-    "spy_close": 703.5,
+    "spy_close": 705.29,
     "n_candidates": 0,
     "n_entries": 0,
     "n_executed": 0,
-    "n_exits": 1,
+    "n_exits": 2,
     "n_raw_breakouts": 0,
     "n_heat_blocked": 0,
     "n_cash_blocked": 0,
@@ -21718,15 +21803,31 @@
     "n_stop_dist_filtered": 0,
     "n_volume_filtered": 0,
     "n_stale_filtered": 0,
-    "spy_pct_above_sma200": -4.0421,
-    "exits_executed": [],
+    "spy_pct_above_sma200": -3.812,
+    "exits_executed": [
+      {
+        "ticker": "EL",
+        "shares": 64,
+        "exit_open": 107.66,
+        "exit_price": 107.5523,
+        "net_pnl": -579.92,
+        "pnl_r": -1.0899,
+        "exit_reason": "stop_loss"
+      }
+    ],
     "entries_executed": [],
     "exit_signals": [
       {
-        "ticker": "EL",
-        "exit_reason": "stop_loss",
-        "stop_used": 108.2944,
-        "shares": 64
+        "ticker": "GILD",
+        "exit_reason": "trailing_stop",
+        "stop_used": 167.2817,
+        "shares": 46
+      },
+      {
+        "ticker": "SN",
+        "exit_reason": "trailing_stop",
+        "stop_used": 242.8023,
+        "shares": 31
       }
     ],
     "candidate_signals": [],
@@ -21746,7 +21847,7 @@
     "yf_unavailable_in_pool": 32,
     "total_active": 2960,
     "total_delisted": 1517,
-    "updated_utc": "2026-12-11T11:47:47Z"
+    "updated_utc": "2026-12-11T23:59:12Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -21849,33 +21950,37 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-11T11:47:47Z",
   "daily_summary": {
-    "date": "2026-12-10",
-    "updated_sgt": "2026-12-11 07:38 SGT",
-    "nav_change_pct": -1.59,
-    "spy_change_pct": -2.93,
-    "vs_spy_pct": 1.34,
+    "date": "2026-12-11",
+    "updated_sgt": "2026-12-12 07:59 SGT",
+    "nav_change_pct": 0.06,
+    "spy_change_pct": 0.25,
+    "vs_spy_pct": -0.19,
     "bullets": [
-      "Consumer Cyclical板块中的部分个股（如ANF）今日逆势上涨2.1%，反映出市场对零售企业长期价值的重新认可，特别是在过去十年表现突出的公司仍被看好持续增长潜力。（[1 Growth Stock Up 43% This Y…](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）",
-      "策略净值跑赢SPY 1.34%的主要原因是重仓的Consumer Cyclical板块个股ANF表现抗跌（+2.1%），而SPY整体下跌2.93%时，该板块相对抗跌的特性帮助策略降低了跌幅。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)、[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）",
-      "策略的净值下跌1.59%相对温和，远好于SPY的2.93%跌幅，这种差异的核心驱动是持仓中非Consumer Cyclical的Healthcare板块标的（ROIV、ARGX、TFX、ONC、SGRY合计造成-1,081元亏损）跌幅较大，但这些跌幅被Consumer Cyclical中ANF的强势表现（+152元）部分对冲。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html)、[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)）",
-      "尽管Consumer Cyclical板块整体面临零售成本压力和库存挑战，但市场对该板块中优质公司的选择性上涨反映出\"强者恒强\"的分化格局，这正好与策略重仓该板块的配置优势相符，从而抵消了大盘整体下跌的压力。（[Dillard's Hits Near 52-Week …](https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html)、[1 Growth Stock Up 43% This Y…](https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/)、[If You Invested $1000 in Abe…](https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html)）"
+      "SharkNinja（SN）CEO在股价创历史新高后大幅减持1.9亿美元股票，反映管理层对公司估值的谨慎态度，同时公司现金流为负、库存积压等基本面隐忧引发市场对消费周期类公司盈利可持续性的担忧，导致SN股价下跌2.3%成为今日净值最大拖累。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）",
+      "Consumer Cyclical板块整体面临估值压力，尽管周五盘中多次出现反弹迹象（盘前上升、午盘回升），但最终收盘仍呈下跌态势，说明市场对消费可选类公司的获利能力存在结构性忧虑，而非单纯的技术性调整。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204718871.html)、[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-183453339.html)、[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html)）",
+      "策略净值相对SPY出现-0.19%的偏差，主要源于重仓的Consumer Cyclical板块标的SN跌幅-2.3%造成的-$174净值损失，而同期SPY仅下跌不足0.25%，Consumer Cyclical的超额跌幅直接拖累了策略表现。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）",
+      "Healthcare板块中TFX上涨2.1%、ONC上涨1.4%的正贡献（合计+$271）部分对冲了SN、GILD等标的的负面影响，但由于策略对Consumer Cyclical的高仓位配置，这些非周期性防守板块的涨幅不足以弥补周期板块的跌幅缺口。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）"
     ],
     "news": [
       {
-        "title": "Sector Update: Consumer Stocks Lower in Afternoon Trading",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-183958564.html"
+        "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204718871.html"
       },
       {
-        "title": "Dillard's Hits Near 52-Week Low: Can the Stock Stage a Comeback?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dillards-hits-near-52-week-143500138.html"
+        "title": "Sector Update: Consumer Stocks Rise Friday Afternoon",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-183453339.html"
       },
       {
-        "title": "1 Growth Stock Up 43% This Year That Still Looks Cheap",
-        "url": "https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/"
+        "title": "Sector Update: Consumer Stocks Advance Pre-Bell Friday",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html"
       },
       {
-        "title": "If You Invested $1000 in Abercrombie & Fitch 10 Years Ago, This Is How Much You'd Have Now",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-abercrombie-fitch-10-123003917.html"
+        "title": "SharkNinja’s CEO Just Sold $190 Million of Stock in 3 Days",
+        "url": "https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/"
+      },
+      {
+        "title": "Abercrombie & Fitch Pays For Its Buyback In Cash",
+        "url": "https://www.trefis.com/stock/anf/articles/634052/abercrombie-fitch-pays-for-its-buyback-in-cash/2026-12-11"
       }
     ]
   },
