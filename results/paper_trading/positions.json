@@ -21835,7 +21835,7 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
+  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
@@ -21956,10 +21956,10 @@
     "spy_change_pct": 0.25,
     "vs_spy_pct": -0.19,
     "bullets": [
-      "SharkNinja\uff08SN\uff09CEO\u5728\u80a1\u4ef7\u521b\u5386\u53f2\u65b0\u9ad8\u540e\u5927\u5e45\u51cf\u63011.9\u4ebf\u7f8e\u5143\u80a1\u7968\uff0c\u53cd\u6620\u7ba1\u7406\u5c42\u5bf9\u516c\u53f8\u4f30\u503c\u7684\u8c28\u614e\u6001\u5ea6\uff0c\u540c\u65f6\u516c\u53f8\u73b0\u91d1\u6d41\u4e3a\u8d1f\u3001\u5e93\u5b58\u79ef\u538b\u7b49\u57fa\u672c\u9762\u9690\u5fe7\u5f15\u53d1\u5e02\u573a\u5bf9\u6d88\u8d39\u5468\u671f\u7c7b\u516c\u53f8\u76c8\u5229\u53ef\u6301\u7eed\u6027\u7684\u62c5\u5fe7\uff0c\u5bfc\u81f4SN\u80a1\u4ef7\u4e0b\u8dcc2.3%\u6210\u4e3a\u4eca\u65e5\u51c0\u503c\u6700\u5927\u62d6\u7d2f\u3002\uff08[SharkNinja\u2019s CEO Just Sold $\u2026](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)\uff09",
-      "Consumer Cyclical\u677f\u5757\u6574\u4f53\u9762\u4e34\u4f30\u503c\u538b\u529b\uff0c\u5c3d\u7ba1\u5468\u4e94\u76d8\u4e2d\u591a\u6b21\u51fa\u73b0\u53cd\u5f39\u8ff9\u8c61\uff08\u76d8\u524d\u4e0a\u5347\u3001\u5348\u76d8\u56de\u5347\uff09\uff0c\u4f46\u6700\u7ec8\u6536\u76d8\u4ecd\u5448\u4e0b\u8dcc\u6001\u52bf\uff0c\u8bf4\u660e\u5e02\u573a\u5bf9\u6d88\u8d39\u53ef\u9009\u7c7b\u516c\u53f8\u7684\u83b7\u5229\u80fd\u529b\u5b58\u5728\u7ed3\u6784\u6027\u5fe7\u8651\uff0c\u800c\u975e\u5355\u7eaf\u7684\u6280\u672f\u6027\u8c03\u6574\u3002\uff08[Sector Update: Consumer Stoc\u2026](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204718871.html)\u3001[Sector Update: Consumer Stoc\u2026](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-183453339.html)\u3001[Sector Update: Consumer Stoc\u2026](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html)\uff09",
-      "\u7b56\u7565\u51c0\u503c\u76f8\u5bf9SPY\u51fa\u73b0-0.19%\u7684\u504f\u5dee\uff0c\u4e3b\u8981\u6e90\u4e8e\u91cd\u4ed3\u7684Consumer Cyclical\u677f\u5757\u6807\u7684SN\u8dcc\u5e45-2.3%\u9020\u6210\u7684-$174\u51c0\u503c\u635f\u5931\uff0c\u800c\u540c\u671fSPY\u4ec5\u4e0b\u8dcc\u4e0d\u8db30.25%\uff0cConsumer Cyclical\u7684\u8d85\u989d\u8dcc\u5e45\u76f4\u63a5\u62d6\u7d2f\u4e86\u7b56\u7565\u8868\u73b0\u3002\uff08[SharkNinja\u2019s CEO Just Sold $\u2026](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)\uff09",
-      "Healthcare\u677f\u5757\u4e2dTFX\u4e0a\u6da82.1%\u3001ONC\u4e0a\u6da81.4%\u7684\u6b63\u8d21\u732e\uff08\u5408\u8ba1+$271\uff09\u90e8\u5206\u5bf9\u51b2\u4e86SN\u3001GILD\u7b49\u6807\u7684\u7684\u8d1f\u9762\u5f71\u54cd\uff0c\u4f46\u7531\u4e8e\u7b56\u7565\u5bf9Consumer Cyclical\u7684\u9ad8\u4ed3\u4f4d\u914d\u7f6e\uff0c\u8fd9\u4e9b\u975e\u5468\u671f\u6027\u9632\u5b88\u677f\u5757\u7684\u6da8\u5e45\u4e0d\u8db3\u4ee5\u5f25\u8865\u5468\u671f\u677f\u5757\u7684\u8dcc\u5e45\u7f3a\u53e3\u3002\uff08[SharkNinja\u2019s CEO Just Sold $\u2026](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)\uff09"
+      "SharkNinja（SN）CEO在股价创历史新高后大幅减持1.9亿美元股票，反映管理层对公司估值的谨慎态度，同时公司现金流为负、库存积压等基本面隐忧引发市场对消费周期类公司盈利可持续性的担忧，导致SN股价下跌2.3%成为今日净值最大拖累。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）",
+      "Consumer Cyclical板块整体面临估值压力，尽管周五盘中多次出现反弹迹象（盘前上升、午盘回升），但最终收盘仍呈下跌态势，说明市场对消费可选类公司的获利能力存在结构性忧虑，而非单纯的技术性调整。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204718871.html)、[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-183453339.html)、[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html)）",
+      "策略净值相对SPY出现-0.19%的偏差，主要源于重仓的Consumer Cyclical板块标的SN跌幅-2.3%造成的-$174净值损失，而同期SPY仅下跌不足0.25%，Consumer Cyclical的超额跌幅直接拖累了策略表现。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）",
+      "Healthcare板块中TFX上涨2.1%、ONC上涨1.4%的正贡献（合计+$271）部分对冲了SN、GILD等标的的负面影响，但由于策略对Consumer Cyclical的高仓位配置，这些非周期性防守板块的涨幅不足以弥补周期板块的跌幅缺口。（[SharkNinja’s CEO Just Sold $…](https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/)）"
     ],
     "news": [
       {
@@ -21975,7 +21975,7 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-pre-141224890.html"
       },
       {
-        "title": "SharkNinja\u2019s CEO Just Sold $190 Million of Stock in 3 Days",
+        "title": "SharkNinja’s CEO Just Sold $190 Million of Stock in 3 Days",
         "url": "https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/"
       },
       {
@@ -21984,7 +21984,7 @@
       }
     ]
   },
-  "last_no_op_utc": "2026-12-11T16:04:52Z",
+  "last_no_op_utc": "2026-12-12T15:21:40Z",
   "download_log": {
     "date": "2026-12-03",
     "attempts": [
@@ -22004,7 +22004,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
+        "note": "市场有数据，已生成今日小结",
         "seq": 2
       }
     ],
