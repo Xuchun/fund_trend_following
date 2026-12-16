@@ -22,7 +22,7 @@
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1034.47,
+      "last_known_price": 1028.864990234375,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
@@ -43,7 +43,7 @@
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 328.19,
+      "last_known_price": 326.3299865722656,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
@@ -85,7 +85,7 @@
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 554.59,
+      "last_known_price": 547.5399780273438,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
@@ -106,7 +106,7 @@
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 37.25,
+      "last_known_price": 36.64500045776367,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
@@ -127,7 +127,7 @@
       "lowest_low": 385.0,
       "atr_at_entry": 12.7293,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 443.76,
+      "last_known_price": 446.0350036621094,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.22,
       "entry_regime": "BULL",
@@ -148,7 +148,7 @@
       "lowest_low": 25.62,
       "atr_at_entry": 0.8349,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 25.66,
+      "last_known_price": 25.93000030517578,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.29,
       "entry_regime": "BULL",
@@ -169,7 +169,7 @@
       "lowest_low": 170.865,
       "atr_at_entry": 5.7708,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 176.02,
+      "last_known_price": 174.17999267578125,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.24,
       "entry_regime": "BULL",
@@ -190,7 +190,7 @@
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 172.72,
+      "last_known_price": 174.6510009765625,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
@@ -211,7 +211,7 @@
       "lowest_low": 157.5,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 165.15,
+      "last_known_price": 166.4499969482422,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
@@ -232,7 +232,7 @@
       "lowest_low": 43.16,
       "atr_at_entry": 1.5333,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 43.94,
+      "last_known_price": 42.61000061035156,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.24,
       "entry_regime": "BULL",
@@ -253,7 +253,7 @@
       "lowest_low": 128.03,
       "atr_at_entry": 2.8814,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 132.21,
+      "last_known_price": 126.06999969482422,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
@@ -274,7 +274,7 @@
       "lowest_low": 42.73,
       "atr_at_entry": 1.3259,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 43.31,
+      "last_known_price": 41.86000061035156,
       "last_price_date": "2026-12-14",
       "entry_commission": 1.12,
       "entry_regime": "BULL",
@@ -295,7 +295,7 @@
       "lowest_low": 170.55,
       "atr_at_entry": 8.8264,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 182.4,
+      "last_known_price": 182.34500122070312,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
@@ -316,7 +316,7 @@
       "lowest_low": 1124.79,
       "atr_at_entry": 37.1746,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1125.22,
+      "last_known_price": 1141.3800048828125,
       "last_price_date": "2026-12-14",
       "entry_commission": 2.11,
       "entry_regime": "BEAR",
@@ -337,7 +337,7 @@
       "lowest_low": 217.18,
       "atr_at_entry": 5.6012,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 217.43,
+      "last_known_price": 217.6649932861328,
       "last_price_date": "2026-12-14",
       "entry_commission": 1.15,
       "entry_regime": "BEAR",
@@ -21973,17 +21973,41 @@
   "tiingo_universe_synced_utc": "2026-12-16T09:58:16Z",
   "daily_summary": {
     "date": "2026-12-15",
-    "updated_sgt": "2026-12-16 10:41 SGT",
-    "nav_change_pct": null,
-    "spy_change_pct": null,
-    "vs_spy_pct": null,
+    "updated_sgt": "2026-12-17 01:26 SGT",
+    "nav_change_pct": -0.5,
+    "spy_change_pct": -0.68,
+    "vs_spy_pct": 0.18,
     "bullets": [
-      "📊 2026-12-15 收盘数据尚未获取到，正在持续重试，获取成功后将自动更新。"
+      "📰 [Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls](https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html)（Yahoo Finance，2026-12-16）",
+      "📰 [The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year](https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year/)（Yahoo Finance，2026-12-16）",
+      "📰 [These 2 consumer staples stocks are new Top Picks at Citi](https://finance.yahoo.com/markets/stocks/articles/2-consumer-staples-stocks-top-143758641.html)（Yahoo Finance，2026-12-16）",
+      "📰 [Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo](https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html)（Yahoo Finance，2026-12-16）",
+      "📰 [Should You Pick P&G Stock Over Its Rivals?](https://www.trefis.com/stock/pg/articles/635205/should-you-pick-p-g-stock-over-its-rivals/2026-12-16)（Yahoo Finance，2026-12-16）"
     ],
-    "news": [],
-    "data_pending": true
+    "news": [
+      {
+        "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html"
+      },
+      {
+        "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
+        "url": "https://247wallst.com/investing/2026/12/16/the-5-days-of-dividends-day-3-defensive-dividend-stocks-for-the-new-year/"
+      },
+      {
+        "title": "These 2 consumer staples stocks are new Top Picks at Citi",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/2-consumer-staples-stocks-top-143758641.html"
+      },
+      {
+        "title": "Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html"
+      },
+      {
+        "title": "Should You Pick P&G Stock Over Its Rivals?",
+        "url": "https://www.trefis.com/stock/pg/articles/635205/should-you-pick-p-g-stock-over-its-rivals/2026-12-16"
+      }
+    ]
   },
-  "last_no_op_utc": "2026-12-16T12:04:53Z",
+  "last_no_op_utc": "2026-12-16T17:26:23Z",
   "download_log": {
     "date": "2026-12-15",
     "attempts": [
@@ -22015,14 +22039,17 @@
         "attempt": 2,
         "next_retry_sgt": "2026-12-16 20:30 SGT",
         "seq": 3
+      },
+      {
+        "time_sgt": "2026-12-17 01:26 SGT",
+        "type": "retry_probe",
+        "status": "data_available",
+        "success": 1,
+        "failed": 0,
+        "note": "市场有数据，已生成今日小结",
+        "seq": 4
       }
     ],
     "holiday": null
-  },
-  "no_data_probe": {
-    "date": "2026-12-15",
-    "attempt": 3,
-    "next_retry_utc": "2026-12-16T12:30:00Z",
-    "next_retry_sgt": "2026-12-16 20:30 SGT"
   }
 }
