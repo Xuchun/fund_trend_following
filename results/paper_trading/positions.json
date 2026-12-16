@@ -21972,63 +21972,38 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-15T16:15:07Z",
   "daily_summary": {
-    "date": "2026-12-14",
-    "updated_sgt": "2026-12-16 04:00 SGT",
-    "nav_change_pct": -0.14,
-    "spy_change_pct": -1.11,
-    "vs_spy_pct": 0.97,
+    "date": "2026-12-15",
+    "updated_sgt": "2026-12-16 10:41 SGT",
+    "nav_change_pct": null,
+    "spy_change_pct": null,
+    "vs_spy_pct": null,
     "bullets": [
-      "Consumer Cyclical 板块中的强势个股（如ANF上涨2.1%）得益于企业盈利指引向好，市场对展现出增长动能的消费公司给予了明显的估值溢价，这推动了整个板块相对于大盘的超额表现。（[Retail Therapy: Consumer ETF…](https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct)）",
-      "策略净值相比SPY高出0.97%的正偏差，主要源于重仓Consumer Cyclical板块中的ANF等强势个股表现优于大盘，同时Technology板块的PCTY（-2.2%）、G（-1.5%）等持仓大幅下跌对SPY的拖累更大，形成了策略vs大盘的相对强势。（[Retail Therapy: Consumer ETF…](https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct)）",
-      "市场今日呈现分化特征，Consumer Cyclical板块中那些盈利指引乐观的公司获得买盘支撑，而包括PCTY等科技股在内的其他板块个股遭受抛售压力，这导致策略的板块配置优势得以显现，净值超额收益达+0.97%。（[Retail Therapy: Consumer ETF…](https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct)）"
+      "📊 2026-12-15 收盘数据尚未获取到，正在持续重试，获取成功后将自动更新。"
     ],
-    "news": [
-      {
-        "title": "Sector Update: Consumer Stocks Decline in Afternoon Trading",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-182708997.html"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Advancing Pre-Bell Tuesday",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advancing-pre-135225383.html"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204632530.html"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-185528971.html"
-      },
-      {
-        "title": "Retail Therapy: Consumer ETFs Sink, But SFIX, CHWY, CHTR Find Buyers— RH, WOOF, BIRK Stocks Drag",
-        "url": "https://stocktwits.com/news-articles/markets/equity/retail-therapy-consumer-et-fs-sink-but-sfix-chwy-chtr-find-buyers-rh-woof-birk-stocks-drag/cN5vYpZR9Ct"
-      }
-    ]
+    "news": [],
+    "data_pending": true
   },
-  "last_no_op_utc": "2026-12-12T22:48:29Z",
+  "last_no_op_utc": "2026-12-16T02:41:45Z",
   "download_log": {
-    "date": "2026-12-03",
+    "date": "2026-12-15",
     "attempts": [
       {
-        "time_sgt": "2026-12-04 09:45 SGT",
+        "time_sgt": "2026-12-16 10:41 SGT",
         "type": "main_probe",
         "status": "no_data",
         "success": 0,
         "failed": 0,
         "attempt": 1,
-        "next_retry_sgt": "2026-12-04 10:30 SGT",
+        "next_retry_sgt": "2026-12-16 11:30 SGT",
         "seq": 1
-      },
-      {
-        "time_sgt": "2026-12-04 16:39 SGT",
-        "type": "retry_probe",
-        "status": "data_available",
-        "success": 1,
-        "failed": 0,
-        "note": "市场有数据，已生成今日小结",
-        "seq": 2
       }
     ],
     "holiday": null
+  },
+  "no_data_probe": {
+    "date": "2026-12-15",
+    "attempt": 2,
+    "next_retry_utc": "2026-12-16T03:30:00Z",
+    "next_retry_sgt": "2026-12-16 11:30 SGT"
   }
 }
