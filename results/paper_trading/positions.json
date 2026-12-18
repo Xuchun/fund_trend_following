@@ -22040,19 +22040,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2116,
+    "tiingo_eligible": 2113,
     "yf_downloadable": 2087,
-    "yf_unavailable_in_pool": 29,
-    "total_active": 2959,
-    "total_delisted": 1518,
-    "updated_utc": "2026-12-17T06:53:22Z"
+    "yf_unavailable_in_pool": 26,
+    "total_active": 2957,
+    "total_delisted": 1520,
+    "updated_utc": "2026-12-18T01:48:12Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -22153,7 +22153,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-17T02:50:40Z",
+  "tiingo_universe_synced_utc": "2026-12-18T01:48:12Z",
   "daily_summary": {
     "date": "2026-12-16",
     "updated_sgt": "2026-12-17 14:53 SGT",
@@ -22161,10 +22161,10 @@
     "spy_change_pct": 1.1,
     "vs_spy_pct": -0.94,
     "bullets": [
-      "Disney作为传播媒体巨头，今日因BofA上调目标价至$195的利好消息仍未能提振股价，反而下跌2.7%，说明市场对其盈利增长预期存在实质性担忧，不仅是价格目标的乐观预期难以转化为即时买盘。（[BofA Sees 50% Upside in Disn…](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)、[Disney Is Near Its High. Ban…](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)）",
-      "英国监管层引入电视级别的流媒体监管标准，对Netflix、Amazon和Disney等流媒体平台构成长期成本压力和经营灵活性限制，投资者因此对该板块的盈利空间和增长前景产生消极预期。（[Netflix, Amazon and Disney F…](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)）",
-      "策略净值较SPY偏差-0.94%的主要拉开差距的原因是重仓Communication Services板块中的DIS下跌2.7%（对净值影响-$202），而同板块ROKU基本持平，但ANF（Consumer Cyclical）的强势上涨4.1%（对净值影响+$291）及ONC（Healthcare）上涨2.3%（对净值影响+$177）无法充分对冲通讯服务板块的下跌拖累。（[BofA Sees 50% Upside in Disn…](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)、[Netflix, Amazon and Disney F…](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)）",
-      "策略对Communication Services板块的集中配置暴露了对流媒体行业监管风险和盈利增长预期的系统性低估，当该板块因业绩担忧和监管压力同步走弱时，策略跑输大盘的本质是在没有对冲充分的防守板块配置下过度押注了一个相对脆弱的行业主题。（[BofA Sees 50% Upside in Disn…](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)、[Netflix, Amazon and Disney F…](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)、[Disney Is Near Its High. Ban…](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)）"
+      "Disney\u4f5c\u4e3a\u4f20\u64ad\u5a92\u4f53\u5de8\u5934\uff0c\u4eca\u65e5\u56e0BofA\u4e0a\u8c03\u76ee\u6807\u4ef7\u81f3$195\u7684\u5229\u597d\u6d88\u606f\u4ecd\u672a\u80fd\u63d0\u632f\u80a1\u4ef7\uff0c\u53cd\u800c\u4e0b\u8dcc2.7%\uff0c\u8bf4\u660e\u5e02\u573a\u5bf9\u5176\u76c8\u5229\u589e\u957f\u9884\u671f\u5b58\u5728\u5b9e\u8d28\u6027\u62c5\u5fe7\uff0c\u4e0d\u4ec5\u662f\u4ef7\u683c\u76ee\u6807\u7684\u4e50\u89c2\u9884\u671f\u96be\u4ee5\u8f6c\u5316\u4e3a\u5373\u65f6\u4e70\u76d8\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Disney Is Near Its High. Ban\u2026](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)\uff09",
+      "\u82f1\u56fd\u76d1\u7ba1\u5c42\u5f15\u5165\u7535\u89c6\u7ea7\u522b\u7684\u6d41\u5a92\u4f53\u76d1\u7ba1\u6807\u51c6\uff0c\u5bf9Netflix\u3001Amazon\u548cDisney\u7b49\u6d41\u5a92\u4f53\u5e73\u53f0\u6784\u6210\u957f\u671f\u6210\u672c\u538b\u529b\u548c\u7ecf\u8425\u7075\u6d3b\u6027\u9650\u5236\uff0c\u6295\u8d44\u8005\u56e0\u6b64\u5bf9\u8be5\u677f\u5757\u7684\u76c8\u5229\u7a7a\u95f4\u548c\u589e\u957f\u524d\u666f\u4ea7\u751f\u6d88\u6781\u9884\u671f\u3002\uff08[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\uff09",
+      "\u7b56\u7565\u51c0\u503c\u8f83SPY\u504f\u5dee-0.94%\u7684\u4e3b\u8981\u62c9\u5f00\u5dee\u8ddd\u7684\u539f\u56e0\u662f\u91cd\u4ed3Communication Services\u677f\u5757\u4e2d\u7684DIS\u4e0b\u8dcc2.7%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd-$202\uff09\uff0c\u800c\u540c\u677f\u5757ROKU\u57fa\u672c\u6301\u5e73\uff0c\u4f46ANF\uff08Consumer Cyclical\uff09\u7684\u5f3a\u52bf\u4e0a\u6da84.1%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd+$291\uff09\u53caONC\uff08Healthcare\uff09\u4e0a\u6da82.3%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd+$177\uff09\u65e0\u6cd5\u5145\u5206\u5bf9\u51b2\u901a\u8baf\u670d\u52a1\u677f\u5757\u7684\u4e0b\u8dcc\u62d6\u7d2f\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\uff09",
+      "\u7b56\u7565\u5bf9Communication Services\u677f\u5757\u7684\u96c6\u4e2d\u914d\u7f6e\u66b4\u9732\u4e86\u5bf9\u6d41\u5a92\u4f53\u884c\u4e1a\u76d1\u7ba1\u98ce\u9669\u548c\u76c8\u5229\u589e\u957f\u9884\u671f\u7684\u7cfb\u7edf\u6027\u4f4e\u4f30\uff0c\u5f53\u8be5\u677f\u5757\u56e0\u4e1a\u7ee9\u62c5\u5fe7\u548c\u76d1\u7ba1\u538b\u529b\u540c\u6b65\u8d70\u5f31\u65f6\uff0c\u7b56\u7565\u8dd1\u8f93\u5927\u76d8\u7684\u672c\u8d28\u662f\u5728\u6ca1\u6709\u5bf9\u51b2\u5145\u5206\u7684\u9632\u5b88\u677f\u5757\u914d\u7f6e\u4e0b\u8fc7\u5ea6\u62bc\u6ce8\u4e86\u4e00\u4e2a\u76f8\u5bf9\u8106\u5f31\u7684\u884c\u4e1a\u4e3b\u9898\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\u3001[Disney Is Near Its High. Ban\u2026](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)\uff09"
     ],
     "news": [
       {
@@ -22228,7 +22228,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 4
       }
     ],
