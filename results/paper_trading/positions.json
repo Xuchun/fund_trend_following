@@ -4,8 +4,8 @@
   "start_date": "2026-06-19",
   "live_start_date": "2026-07-01",
   "initial_nav": 200000.0,
-  "last_update_date": "2026-12-16",
-  "cash": 46776.12206745864,
+  "last_update_date": "2026-12-17",
+  "cash": 46695.77079703453,
   "positions": [
     {
       "ticker": "REGN",
@@ -22,8 +22,8 @@
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1022.52,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 1023.72,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -38,13 +38,13 @@
       "entry_price": 313.3831,
       "shares": 25,
       "stop_loss": 296.9591,
-      "trail_stop": 318.238535,
+      "trail_stop": 318.500678,
       "highest_high": 343.88,
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 327.73,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 323.93,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -85,8 +85,8 @@
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 542.24,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 552.97,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -106,8 +106,8 @@
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 36.43,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 37.09,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Financial Services"
@@ -169,8 +169,8 @@
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 172.78,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 171.9,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Defensive"
@@ -185,13 +185,13 @@
       "entry_price": 157.9978,
       "shares": 47,
       "stop_loss": 149.3652,
-      "trail_stop": 157.477407,
+      "trail_stop": 157.511715,
       "highest_high": 170.8,
       "lowest_low": 157.5,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 165.74,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 165.0,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -227,13 +227,13 @@
       "entry_price": 128.158,
       "shares": 58,
       "stop_loss": 122.3952,
-      "trail_stop": 126.090336,
+      "trail_stop": 126.224819,
       "highest_high": 134.39,
       "lowest_low": 123.59,
       "atr_at_entry": 2.8814,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 126.24,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 126.37,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Communication Services"
@@ -248,13 +248,13 @@
       "entry_price": 183.8537,
       "shares": 41,
       "stop_loss": 166.2009,
-      "trail_stop": 167.913451,
+      "trail_stop": 168.216537,
       "highest_high": 193.48,
       "lowest_low": 170.55,
       "atr_at_entry": 8.8264,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 181.77,
-      "last_price_date": "2026-12-16",
+      "last_known_price": 182.29,
+      "last_price_date": "2026-12-17",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Cyclical"
@@ -5037,6 +5037,12 @@
       "nav": 146407.63,
       "regime": "BEAR",
       "spy_close": 696.15
+    },
+    {
+      "date": "2026-12-17",
+      "nav": 146502.73,
+      "regime": "BEAR",
+      "spy_close": 719.14
     }
   ],
   "pending_exits": [
@@ -21974,17 +21980,43 @@
       ],
       "candidate_signals": [],
       "entry_signals": []
+    },
+    {
+      "date": "2026-12-17",
+      "regime": "BEAR",
+      "spy_close": 719.14,
+      "n_candidates": 0,
+      "n_entries": 0,
+      "n_executed": 0,
+      "n_exits": 0,
+      "n_raw_breakouts": 0,
+      "n_heat_blocked": 0,
+      "n_cash_blocked": 0,
+      "n_corr_reduced": 0,
+      "n_price_filtered": 0,
+      "n_adv_filtered": 0,
+      "n_breakout_filtered": 0,
+      "n_atr_filtered": 0,
+      "n_stop_dist_filtered": 0,
+      "n_volume_filtered": 0,
+      "n_stale_filtered": 0,
+      "spy_pct_above_sma200": -1.9797,
+      "exits_executed": [],
+      "entries_executed": [],
+      "exit_signals": [],
+      "candidate_signals": [],
+      "entry_signals": []
     }
   ],
-  "last_update_utc": "2026-12-17T06:53:15Z",
+  "last_update_utc": "2026-12-18T06:15:39Z",
   "today_signals": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "regime": "BEAR",
-    "spy_close": 696.15,
+    "spy_close": 719.14,
     "n_candidates": 0,
     "n_entries": 0,
     "n_executed": 0,
-    "n_exits": 1,
+    "n_exits": 0,
     "n_raw_breakouts": 0,
     "n_heat_blocked": 0,
     "n_cash_blocked": 0,
@@ -21996,51 +22028,16 @@
     "n_stop_dist_filtered": 0,
     "n_volume_filtered": 0,
     "n_stale_filtered": 0,
-    "spy_pct_above_sma200": -5.0878,
-    "exits_executed": [
-      {
-        "ticker": "PCTY",
-        "shares": 41,
-        "exit_open": 168.63,
-        "exit_price": 168.4614,
-        "net_pnl": -575.48,
-        "pnl_r": -1.207,
-        "exit_reason": "stop_loss"
-      },
-      {
-        "ticker": "G",
-        "shares": 83,
-        "exit_open": 41.31,
-        "exit_price": 41.2687,
-        "net_pnl": -323.06,
-        "pnl_r": -1.458,
-        "exit_reason": "stop_loss"
-      },
-      {
-        "ticker": "IBB",
-        "shares": 17,
-        "exit_open": 214.71,
-        "exit_price": 214.4953,
-        "net_pnl": -205.24,
-        "pnl_r": -1.0659,
-        "exit_reason": "stop_loss"
-      }
-    ],
+    "spy_pct_above_sma200": -1.9797,
+    "exits_executed": [],
     "entries_executed": [],
-    "exit_signals": [
-      {
-        "ticker": "ROIV",
-        "exit_reason": "trailing_stop",
-        "stop_used": 43.1302,
-        "shares": 167
-      }
-    ],
+    "exit_signals": [],
     "candidate_signals": [],
     "entry_signals": []
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
+  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
@@ -22052,7 +22049,7 @@
     "yf_unavailable_in_pool": 26,
     "total_active": 2957,
     "total_delisted": 1520,
-    "updated_utc": "2026-12-18T01:48:12Z"
+    "updated_utc": "2026-12-18T06:15:47Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -22155,37 +22152,36 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-18T01:48:12Z",
   "daily_summary": {
-    "date": "2026-12-16",
-    "updated_sgt": "2026-12-17 14:53 SGT",
-    "nav_change_pct": 0.16,
-    "spy_change_pct": 1.1,
-    "vs_spy_pct": -0.94,
+    "date": "2026-12-17",
+    "updated_sgt": "2026-12-18 14:15 SGT",
+    "nav_change_pct": 0.06,
+    "spy_change_pct": 3.3,
+    "vs_spy_pct": -3.24,
     "bullets": [
-      "Disney\u4f5c\u4e3a\u4f20\u64ad\u5a92\u4f53\u5de8\u5934\uff0c\u4eca\u65e5\u56e0BofA\u4e0a\u8c03\u76ee\u6807\u4ef7\u81f3$195\u7684\u5229\u597d\u6d88\u606f\u4ecd\u672a\u80fd\u63d0\u632f\u80a1\u4ef7\uff0c\u53cd\u800c\u4e0b\u8dcc2.7%\uff0c\u8bf4\u660e\u5e02\u573a\u5bf9\u5176\u76c8\u5229\u589e\u957f\u9884\u671f\u5b58\u5728\u5b9e\u8d28\u6027\u62c5\u5fe7\uff0c\u4e0d\u4ec5\u662f\u4ef7\u683c\u76ee\u6807\u7684\u4e50\u89c2\u9884\u671f\u96be\u4ee5\u8f6c\u5316\u4e3a\u5373\u65f6\u4e70\u76d8\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Disney Is Near Its High. Ban\u2026](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)\uff09",
-      "\u82f1\u56fd\u76d1\u7ba1\u5c42\u5f15\u5165\u7535\u89c6\u7ea7\u522b\u7684\u6d41\u5a92\u4f53\u76d1\u7ba1\u6807\u51c6\uff0c\u5bf9Netflix\u3001Amazon\u548cDisney\u7b49\u6d41\u5a92\u4f53\u5e73\u53f0\u6784\u6210\u957f\u671f\u6210\u672c\u538b\u529b\u548c\u7ecf\u8425\u7075\u6d3b\u6027\u9650\u5236\uff0c\u6295\u8d44\u8005\u56e0\u6b64\u5bf9\u8be5\u677f\u5757\u7684\u76c8\u5229\u7a7a\u95f4\u548c\u589e\u957f\u524d\u666f\u4ea7\u751f\u6d88\u6781\u9884\u671f\u3002\uff08[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\uff09",
-      "\u7b56\u7565\u51c0\u503c\u8f83SPY\u504f\u5dee-0.94%\u7684\u4e3b\u8981\u62c9\u5f00\u5dee\u8ddd\u7684\u539f\u56e0\u662f\u91cd\u4ed3Communication Services\u677f\u5757\u4e2d\u7684DIS\u4e0b\u8dcc2.7%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd-$202\uff09\uff0c\u800c\u540c\u677f\u5757ROKU\u57fa\u672c\u6301\u5e73\uff0c\u4f46ANF\uff08Consumer Cyclical\uff09\u7684\u5f3a\u52bf\u4e0a\u6da84.1%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd+$291\uff09\u53caONC\uff08Healthcare\uff09\u4e0a\u6da82.3%\uff08\u5bf9\u51c0\u503c\u5f71\u54cd+$177\uff09\u65e0\u6cd5\u5145\u5206\u5bf9\u51b2\u901a\u8baf\u670d\u52a1\u677f\u5757\u7684\u4e0b\u8dcc\u62d6\u7d2f\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\uff09",
-      "\u7b56\u7565\u5bf9Communication Services\u677f\u5757\u7684\u96c6\u4e2d\u914d\u7f6e\u66b4\u9732\u4e86\u5bf9\u6d41\u5a92\u4f53\u884c\u4e1a\u76d1\u7ba1\u98ce\u9669\u548c\u76c8\u5229\u589e\u957f\u9884\u671f\u7684\u7cfb\u7edf\u6027\u4f4e\u4f30\uff0c\u5f53\u8be5\u677f\u5757\u56e0\u4e1a\u7ee9\u62c5\u5fe7\u548c\u76d1\u7ba1\u538b\u529b\u540c\u6b65\u8d70\u5f31\u65f6\uff0c\u7b56\u7565\u8dd1\u8f93\u5927\u76d8\u7684\u672c\u8d28\u662f\u5728\u6ca1\u6709\u5bf9\u51b2\u5145\u5206\u7684\u9632\u5b88\u677f\u5757\u914d\u7f6e\u4e0b\u8fc7\u5ea6\u62bc\u6ce8\u4e86\u4e00\u4e2a\u76f8\u5bf9\u8106\u5f31\u7684\u884c\u4e1a\u4e3b\u9898\u3002\uff08[BofA Sees 50% Upside in Disn\u2026](https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/)\u3001[Netflix, Amazon and Disney F\u2026](https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html)\u3001[Disney Is Near Its High. Ban\u2026](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34)\uff09"
+      "Consumer Defensive 板块今日承压的深层逻辑在于市场风险偏好上升，投资者在 SPY 大幅上涨 3.30% 的背景下转向高成长性资产，导致防御性的日用消费品类（如 PG 跌幅 -0.5%）相对失利，而这正是 Procter & Gamble 等龙头企业面临的基本面挑战——它们虽然拥有稳定的派息和必需品属性，但增长天花板相对较低，无法在市场风险偏好升温时获得同等的估值溢价。（[Procter & Gamble vs. Starbuc…](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)、[If a Bear Market Comes, Thes…](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)、[Lowe’s or Procter & Gamble: …](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)）",
+      "策略净值与 SPY 的 -3.24% 负偏差主要源于两股力量的反向作用：一方面，策略的 Consumer Defensive 重仓 PG（-0.5%）直接拖累净值表现，另一方面策略同时持有的高成长标的（如 MSI +2.0% 贡献 +161 元、IBN +1.8% 贡献 +145 元）虽然有所弥补，但这些标的的涨幅与权重仍不足以抵消整个投资组合相对大盘的滞后，最终导致净值只上涨 0.06%，远低于 SPY 的 3.30%。（[Procter & Gamble vs. Starbuc…](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)、[Procter And Gamble (PG) Adds…](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-adds-fast-221115346.html)、[If a Bear Market Comes, Thes…](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)、[Lowe’s or Procter & Gamble: …](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)）",
+      "新闻中关于 PG 收购 DRMTLGY 和多家机构评选 PG 为长期稳健持仓的正面论述，反映出市场对 Consumer Defensive 龙头的理解仍停留在\"熊市避风港\"的定位上，但在风险资产上升、流动性宽松的交"
     ],
     "news": [
       {
-        "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year",
-        "url": "https://finance.yahoo.com/m/9f00a7c9-1ce6-319e-9e2c-01d86afedc97/abc-renews-jimmy-kimmel-late.html"
+        "title": "Procter & Gamble vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/"
       },
       {
-        "title": "BofA Sees 50% Upside in Disney Stock With a Street-High $195 Target",
-        "url": "https://247wallst.com/investing/2026/12/16/bofa-sees-50-upside-in-disney-stock-with-a-street-high-195-target/"
+        "title": "Procter And Gamble (PG) Adds A Fast Growing Skincare Brand",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-adds-fast-221115346.html"
       },
       {
-        "title": "VSNT or DIS: Which Is the Better Value Stock Right Now?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/vsnt-dis-better-value-stock-154003595.html"
+        "title": "If a Bear Market Comes, These Consumer Staples Dividend Stocks Are the Safe Place to Be",
+        "url": "https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/"
       },
       {
-        "title": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
-        "url": "https://finance.yahoo.com/media-advertising/articles/netflix-amazon-disney-face-tougher-135306554.html"
+        "title": "Lowe’s or Procter & Gamble: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+        "url": "https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36"
       },
       {
-        "title": "Disney Is Near Its High. Bank of America Sees Another 50%",
-        "url": "https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34"
+        "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
+        "url": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/"
       }
     ]
   },
@@ -22228,7 +22224,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
+        "note": "市场有数据，已生成今日小结",
         "seq": 4
       }
     ],
