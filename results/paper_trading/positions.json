@@ -22037,19 +22037,19 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
+  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
     "updated_utc": "2026-12-02T22:26:17Z"
   },
   "universe_stats": {
-    "tiingo_eligible": 2113,
-    "yf_downloadable": 2087,
-    "yf_unavailable_in_pool": 26,
-    "total_active": 2957,
-    "total_delisted": 1520,
-    "updated_utc": "2026-12-18T06:15:47Z"
+    "tiingo_eligible": 2110,
+    "yf_downloadable": 2085,
+    "yf_unavailable_in_pool": 25,
+    "total_active": 2942,
+    "total_delisted": 1535,
+    "updated_utc": "2026-12-19T01:42:19Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -22150,7 +22150,7 @@
     "ZVZZT",
     "ZXZZT"
   ],
-  "tiingo_universe_synced_utc": "2026-12-18T01:48:12Z",
+  "tiingo_universe_synced_utc": "2026-12-19T01:42:19Z",
   "daily_summary": {
     "date": "2026-12-17",
     "updated_sgt": "2026-12-18 14:15 SGT",
@@ -22158,9 +22158,9 @@
     "spy_change_pct": 3.3,
     "vs_spy_pct": -3.24,
     "bullets": [
-      "Consumer Defensive 板块今日承压的深层逻辑在于市场风险偏好上升，投资者在 SPY 大幅上涨 3.30% 的背景下转向高成长性资产，导致防御性的日用消费品类（如 PG 跌幅 -0.5%）相对失利，而这正是 Procter & Gamble 等龙头企业面临的基本面挑战——它们虽然拥有稳定的派息和必需品属性，但增长天花板相对较低，无法在市场风险偏好升温时获得同等的估值溢价。（[Procter & Gamble vs. Starbuc…](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)、[If a Bear Market Comes, Thes…](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)、[Lowe’s or Procter & Gamble: …](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)）",
-      "策略净值与 SPY 的 -3.24% 负偏差主要源于两股力量的反向作用：一方面，策略的 Consumer Defensive 重仓 PG（-0.5%）直接拖累净值表现，另一方面策略同时持有的高成长标的（如 MSI +2.0% 贡献 +161 元、IBN +1.8% 贡献 +145 元）虽然有所弥补，但这些标的的涨幅与权重仍不足以抵消整个投资组合相对大盘的滞后，最终导致净值只上涨 0.06%，远低于 SPY 的 3.30%。（[Procter & Gamble vs. Starbuc…](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)、[Procter And Gamble (PG) Adds…](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-adds-fast-221115346.html)、[If a Bear Market Comes, Thes…](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)、[Lowe’s or Procter & Gamble: …](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)）",
-      "新闻中关于 PG 收购 DRMTLGY 和多家机构评选 PG 为长期稳健持仓的正面论述，反映出市场对 Consumer Defensive 龙头的理解仍停留在\"熊市避风港\"的定位上，但在风险资产上升、流动性宽松的交"
+      "Consumer Defensive \u677f\u5757\u4eca\u65e5\u627f\u538b\u7684\u6df1\u5c42\u903b\u8f91\u5728\u4e8e\u5e02\u573a\u98ce\u9669\u504f\u597d\u4e0a\u5347\uff0c\u6295\u8d44\u8005\u5728 SPY \u5927\u5e45\u4e0a\u6da8 3.30% \u7684\u80cc\u666f\u4e0b\u8f6c\u5411\u9ad8\u6210\u957f\u6027\u8d44\u4ea7\uff0c\u5bfc\u81f4\u9632\u5fa1\u6027\u7684\u65e5\u7528\u6d88\u8d39\u54c1\u7c7b\uff08\u5982 PG \u8dcc\u5e45 -0.5%\uff09\u76f8\u5bf9\u5931\u5229\uff0c\u800c\u8fd9\u6b63\u662f Procter & Gamble \u7b49\u9f99\u5934\u4f01\u4e1a\u9762\u4e34\u7684\u57fa\u672c\u9762\u6311\u6218\u2014\u2014\u5b83\u4eec\u867d\u7136\u62e5\u6709\u7a33\u5b9a\u7684\u6d3e\u606f\u548c\u5fc5\u9700\u54c1\u5c5e\u6027\uff0c\u4f46\u589e\u957f\u5929\u82b1\u677f\u76f8\u5bf9\u8f83\u4f4e\uff0c\u65e0\u6cd5\u5728\u5e02\u573a\u98ce\u9669\u504f\u597d\u5347\u6e29\u65f6\u83b7\u5f97\u540c\u7b49\u7684\u4f30\u503c\u6ea2\u4ef7\u3002\uff08[Procter & Gamble vs. Starbuc\u2026](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)\u3001[If a Bear Market Comes, Thes\u2026](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)\u3001[Lowe\u2019s or Procter & Gamble: \u2026](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)\uff09",
+      "\u7b56\u7565\u51c0\u503c\u4e0e SPY \u7684 -3.24% \u8d1f\u504f\u5dee\u4e3b\u8981\u6e90\u4e8e\u4e24\u80a1\u529b\u91cf\u7684\u53cd\u5411\u4f5c\u7528\uff1a\u4e00\u65b9\u9762\uff0c\u7b56\u7565\u7684 Consumer Defensive \u91cd\u4ed3 PG\uff08-0.5%\uff09\u76f4\u63a5\u62d6\u7d2f\u51c0\u503c\u8868\u73b0\uff0c\u53e6\u4e00\u65b9\u9762\u7b56\u7565\u540c\u65f6\u6301\u6709\u7684\u9ad8\u6210\u957f\u6807\u7684\uff08\u5982 MSI +2.0% \u8d21\u732e +161 \u5143\u3001IBN +1.8% \u8d21\u732e +145 \u5143\uff09\u867d\u7136\u6709\u6240\u5f25\u8865\uff0c\u4f46\u8fd9\u4e9b\u6807\u7684\u7684\u6da8\u5e45\u4e0e\u6743\u91cd\u4ecd\u4e0d\u8db3\u4ee5\u62b5\u6d88\u6574\u4e2a\u6295\u8d44\u7ec4\u5408\u76f8\u5bf9\u5927\u76d8\u7684\u6ede\u540e\uff0c\u6700\u7ec8\u5bfc\u81f4\u51c0\u503c\u53ea\u4e0a\u6da8 0.06%\uff0c\u8fdc\u4f4e\u4e8e SPY \u7684 3.30%\u3002\uff08[Procter & Gamble vs. Starbuc\u2026](https://www.fool.com/coverage/better-buy/2026/12/17/procter-gamble-vs-starbucks-which-stock-is-a-better-buy-for-2027/)\u3001[Procter And Gamble (PG) Adds\u2026](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-pg-adds-fast-221115346.html)\u3001[If a Bear Market Comes, Thes\u2026](https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/)\u3001[Lowe\u2019s or Procter & Gamble: \u2026](https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36)\uff09",
+      "\u65b0\u95fb\u4e2d\u5173\u4e8e PG \u6536\u8d2d DRMTLGY \u548c\u591a\u5bb6\u673a\u6784\u8bc4\u9009 PG \u4e3a\u957f\u671f\u7a33\u5065\u6301\u4ed3\u7684\u6b63\u9762\u8bba\u8ff0\uff0c\u53cd\u6620\u51fa\u5e02\u573a\u5bf9 Consumer Defensive \u9f99\u5934\u7684\u7406\u89e3\u4ecd\u505c\u7559\u5728\"\u718a\u5e02\u907f\u98ce\u6e2f\"\u7684\u5b9a\u4f4d\u4e0a\uff0c\u4f46\u5728\u98ce\u9669\u8d44\u4ea7\u4e0a\u5347\u3001\u6d41\u52a8\u6027\u5bbd\u677e\u7684\u4ea4"
     ],
     "news": [
       {
@@ -22176,7 +22176,7 @@
         "url": "https://247wallst.com/investing/2026/12/17/if-a-bear-market-comes-these-consumer-staples-dividend-stocks-are-the-safe-place-to-be/"
       },
       {
-        "title": "Lowe’s or Procter & Gamble: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+        "title": "Lowe\u2019s or Procter & Gamble: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
         "url": "https://www.tikr.com/blog/lowes-or-procter-gamble-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261217-8r4w2m36"
       },
       {
@@ -22224,7 +22224,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "市场有数据，已生成今日小结",
+        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
         "seq": 4
       }
     ],
