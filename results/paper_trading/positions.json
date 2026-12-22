@@ -4,8 +4,8 @@
   "start_date": "2026-06-19",
   "live_start_date": "2026-07-01",
   "initial_nav": 200000.0,
-  "last_update_date": "2026-12-18",
-  "cash": 53636.181912379114,
+  "last_update_date": "2026-12-21",
+  "cash": 53596.50690383741,
   "positions": [
     {
       "ticker": "REGN",
@@ -17,13 +17,13 @@
       "entry_price": 928.1472,
       "shares": 8,
       "stop_loss": 877.8458,
-      "trail_stop": 985.735819,
+      "trail_stop": 987.959032,
       "highest_high": 1068.0,
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1029.9,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 1029.86,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -38,13 +38,13 @@
       "entry_price": 313.3831,
       "shares": 25,
       "stop_loss": 296.9591,
-      "trail_stop": 318.500678,
+      "trail_stop": 318.602537,
       "highest_high": 343.88,
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 330.67,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 332.69,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -85,8 +85,8 @@
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 558.38,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 560.19,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -106,8 +106,8 @@
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 36.87,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 36.69,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Financial Services"
@@ -122,13 +122,13 @@
       "entry_price": 410.41,
       "shares": 18,
       "stop_loss": 384.9514,
-      "trail_stop": 424.604873,
+      "trail_stop": 425.291131,
       "highest_high": 457.8,
       "lowest_low": 385.0,
       "atr_at_entry": 12.7293,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 447.92,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 447.76,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.22,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -143,13 +143,13 @@
       "entry_price": 26.7367,
       "shares": 285,
       "stop_loss": 25.0669,
-      "trail_stop": 25.773896,
-      "highest_high": 27.27,
+      "trail_stop": 25.97045,
+      "highest_high": 27.445,
       "lowest_low": 25.58,
       "atr_at_entry": 0.8349,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 27.09,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 27.24,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.29,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -169,8 +169,8 @@
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 174.28,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 173.06,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Defensive"
@@ -190,8 +190,8 @@
       "lowest_low": 157.5,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 165.36,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 162.71,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -211,8 +211,8 @@
       "lowest_low": 123.59,
       "atr_at_entry": 2.8814,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 129.12,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 130.73,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Communication Services"
@@ -227,13 +227,13 @@
       "entry_price": 183.8537,
       "shares": 41,
       "stop_loss": 166.2009,
-      "trail_stop": 168.789711,
+      "trail_stop": 168.896225,
       "highest_high": 193.48,
       "lowest_low": 170.55,
       "atr_at_entry": 8.8264,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 178.99,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 179.52,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Cyclical"
@@ -248,13 +248,13 @@
       "entry_price": 1173.2721,
       "shares": 6,
       "stop_loss": 1098.9229,
-      "trail_stop": 1116.653503,
+      "trail_stop": 1118.883326,
       "highest_high": 1215.28,
       "lowest_low": 1115.2,
       "atr_at_entry": 37.1746,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1124.52,
-      "last_price_date": "2026-12-18",
+      "last_known_price": 1131.66,
+      "last_price_date": "2026-12-21",
       "entry_commission": 2.11,
       "entry_regime": "BEAR",
       "sector": "Healthcare"
@@ -5058,6 +5058,12 @@
       "nav": 147095.44,
       "regime": "BEAR",
       "spy_close": 727.39
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 147113.27,
+      "regime": "BEAR",
+      "spy_close": 731.48
     }
   ],
   "pending_exits": [],
@@ -22035,13 +22041,39 @@
       "exit_signals": [],
       "candidate_signals": [],
       "entry_signals": []
+    },
+    {
+      "date": "2026-12-21",
+      "regime": "BEAR",
+      "spy_close": 731.48,
+      "n_candidates": 0,
+      "n_entries": 0,
+      "n_executed": 0,
+      "n_exits": 0,
+      "n_raw_breakouts": 0,
+      "n_heat_blocked": 0,
+      "n_cash_blocked": 0,
+      "n_corr_reduced": 0,
+      "n_price_filtered": 0,
+      "n_adv_filtered": 0,
+      "n_breakout_filtered": 0,
+      "n_atr_filtered": 0,
+      "n_stop_dist_filtered": 0,
+      "n_volume_filtered": 0,
+      "n_stale_filtered": 0,
+      "spy_pct_above_sma200": -0.0547,
+      "exits_executed": [],
+      "entries_executed": [],
+      "exit_signals": [],
+      "candidate_signals": [],
+      "entry_signals": []
     }
   ],
-  "last_update_utc": "2026-12-19T05:55:55Z",
+  "last_update_utc": "2026-12-22T07:18:50Z",
   "today_signals": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "regime": "BEAR",
-    "spy_close": 727.39,
+    "spy_close": 731.48,
     "n_candidates": 0,
     "n_entries": 0,
     "n_executed": 0,
@@ -22057,18 +22089,8 @@
     "n_stop_dist_filtered": 0,
     "n_volume_filtered": 0,
     "n_stale_filtered": 0,
-    "spy_pct_above_sma200": -0.5684,
-    "exits_executed": [
-      {
-        "ticker": "ROIV",
-        "shares": 167,
-        "exit_open": 41.55,
-        "exit_price": 41.5084,
-        "net_pnl": -538.09,
-        "pnl_r": -1.0423,
-        "exit_reason": "trailing_stop"
-      }
-    ],
+    "spy_pct_above_sma200": -0.0547,
+    "exits_executed": [],
     "entries_executed": [],
     "exit_signals": [],
     "candidate_signals": [],
@@ -22076,7 +22098,7 @@
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
+  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
     "downloaded_count": 2079,
     "total_scanned": 2079,
@@ -22088,7 +22110,7 @@
     "yf_unavailable_in_pool": 22,
     "total_active": 2928,
     "total_delisted": 1549,
-    "updated_utc": "2026-12-22T03:31:23Z"
+    "updated_utc": "2026-12-22T07:18:59Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -22191,37 +22213,37 @@
   ],
   "tiingo_universe_synced_utc": "2026-12-22T03:31:23Z",
   "daily_summary": {
-    "date": "2026-12-18",
-    "updated_sgt": "2026-12-19 13:56 SGT",
-    "nav_change_pct": 0.4,
-    "spy_change_pct": 1.15,
-    "vs_spy_pct": -0.74,
+    "date": "2026-12-21",
+    "updated_sgt": "2026-12-22 15:18 SGT",
+    "nav_change_pct": 0.01,
+    "spy_change_pct": 0.56,
+    "vs_spy_pct": -0.55,
     "bullets": [
-      "Consumer Cyclical\u677f\u5757\u4eca\u65e5\u4e0b\u8dcc\u7684\u6838\u5fc3\u539f\u56e0\u662f\u6d88\u8d39\u4fe1\u5fc3\u8d70\u5f31\uff0c\u5723\u8bde\u6811\u9500\u552e\u6570\u636e\u663e\u793a\u7ebd\u7ea6\u57ce\u5e02\u6d88\u8d39\u9700\u6c42\u4f4e\u8ff7\uff0c\u8fd9\u4e00\u5148\u884c\u6307\u6807\u9884\u793a\u6574\u4e2a\u5047\u671f\u5b63\u8282\u6d88\u8d39\u652f\u51fa\u53ef\u80fd\u4e0d\u53ca\u9884\u671f\uff0c\u6253\u538b\u4e86\u5bf9\u53ef\u9009\u6d88\u8d39\u80a1\u7684\u4f30\u503c\u9884\u671f\u3002\uff08[Christmas Tree Sales Offer C\u2026](https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html)\uff09",
-      "\u7b56\u7565\u91cd\u4ed3\u7684Consumer Cyclical\u9f99\u5934ANF\u4e0b\u8dcc1.8%\u9020\u6210\u51c0\u503c\u627f\u538b135\u7f8e\u5143\uff0c\u4f46\u540c\u671fSPY\u6574\u4f53\u4e0a\u6da81.15%\uff0c\u8fd9\u8bf4\u660e\u5927\u76d8\u6da8\u5e45\u4e3b\u8981\u6765\u81ea\u975eConsumer Cyclical\u677f\u5757\u7684\u5176\u4ed6\u884c\u4e1a\u652f\u6491\u3002\uff08[How Is Avery Dennison's Stoc\u2026](https://www.barchart.com/story/news/9345365/how-is-avery-dennison-s-stock-performance-compared-to-other-consumer-discretionary-stocks)\uff09",
-      "\u7b56\u7565\u51c0\u503c\u504f\u79bbSPY -0.74%\u7684\u6838\u5fc3\u539f\u56e0\u5728\u4e8e\u6301\u4ed3\u7ed3\u6784\u5931\u914d\uff1aVRSN(Technology +2.1%\u8d21\u732e169\u7f8e\u5143)\u3001SGRY(Healthcare +4.4%\u8d21\u732e322\u7f8e\u5143)\u3001DIS(Communication Services +2.2%\u8d21\u732e160\u7f8e\u5143)\u7b49\u975eConsumer Cyclical\u7684\u5f3a\u52bf\u80a1\u7968\u65e0\u6cd5\u5f25\u8865ANF\u7b49\u53ef\u9009\u6d88\u8d39\u80a1\u7684\u8dcc\u5e45\uff0c\u5bfc\u81f4\u91cd\u4ed3Consumer Cyclical\u7684\u7b56\u7565\u8868\u73b0\u6ede\u540e\u4e8e\u591a\u5143\u5316\u914d\u7f6e\u7684SPY\u3002\uff08[Christmas Tree Sales Offer C\u2026](https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html)\u3001[XLY Vs. Staples: 40% Ahead O\u2026](https://www.trefis.com/stock/xly/articles/636196/40-ahead-of-staples-in-10-years-8-behind-in-5-the-xly-record/2026-12-18)\u3001[How Is Avery Dennison's Stoc\u2026](https://www.barchart.com/story/news/9345365/how-is-avery-dennison-s-stock-performance-compared-to-other-consumer-discretionary-stocks)\uff09",
-      "\u6d88\u8d39\u5468\u671f\u6027\u884c\u4e1a\u4f5c\u4e3a\u7ecf\u6d4e\u654f\u611f\u677f\u5757\uff0c\u5728\u6d88\u8d39\u652f\u51fa\u9884\u671f\u4e0b\u8c03\u65f6\u4f1a\u906d\u53d7\u66f4\u5927\u4f30\u503c\u538b\u529b\uff0c\u8fd9\u4e0e\u5f53\u65e5\u5927\u76d8\u7ed3\u6784\u6027\u4e0a\u6da8\u5f62\u6210\u5206\u5316\uff0c\u53cd\u6620\u4e86\u5e02\u573a\u5728\u5047\u671f\u6d88\u8d39\u524d\u666f\u4e0a\u7684\u8c28\u614e\u6001\u5ea6\u3002\uff08[Christmas Tree Sales Offer C\u2026](https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html)\uff09"
+      "市场今日对消费防御板块中的高股息类个股进行了获利回吐，因为这类标的近期因收益稳定性而被高估，而新闻中关于某知名派息股削减股息的警示表明高股息策略的可持续性存在风险。（[How Much You Need Invested t…](https://247wallst.com/investing/2026/12/21/how-much-you-need-invested-to-collect-1000-a-month-from-these-dividend-stocks/)、[Is Kimberly-Clark Stock Safe…](https://www.trefis.com/stock/kmb/articles/637115/is-kimberly-clark-stock-safer-or-riskier-than-a-year-ago/2026-12-21)）",
+      "PG作为策略重仓的消费防御龙头下跌0.7%（净值拖累-54美元），而同期SPY上涨0.56%，这0.55%的相对偏差主要源于策略对dividend-focused defensive stocks的集中配置在市场风险偏好上升时的相对表现不足。（[Can Fabric & Home Care Keep …](https://finance.yahoo.com/markets/stocks/articles/fabric-home-care-keep-pgs-162600451.html)、[Skip the crowded AI trade fo…](https://finance.yahoo.com/markets/stocks/articles/skip-crowded-ai-trade-5-135028920.html)）",
+      "消费防御板块作为低风险、低贝塔的现金生成型业务，在市场整体风险偏好回升的日子里缺乏向上的驱动力，而科技（VRSN +0.6%，+50美元）和通信服务（DIS +1.2%，+93美元）等高贝塔板块的反弹进一步拉大了相对收益的差距。（[Skip the crowded AI trade fo…](https://finance.yahoo.com/markets/stocks/articles/skip-crowded-ai-trade-5-135028920.html)）",
+      "Healthcare板块（TFX -1.6%、ONC -0.0%）的大幅下跌虽然对策略净值造成最大绝对冲击（-125美元），但这反映的是医疗健康的系统性风险而非消费防御板块的特殊原因，策略对消费防御的偏好配置在市场风险偏好轮换的背景下暴露了低波动性配置的相对劣势。（[Skip the crowded AI trade fo…](https://finance.yahoo.com/markets/stocks/articles/skip-crowded-ai-trade-5-135028920.html)、[Is Kimberly-Clark Stock Safe…](https://www.trefis.com/stock/kmb/articles/637115/is-kimberly-clark-stock-safer-or-riskier-than-a-year-ago/2026-12-21)）"
     ],
     "news": [
       {
-        "title": "Sector Update: Consumer Stocks Gain Late Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-gain-afternoon-204514547.html"
+        "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
+        "url": "https://www.kiplinger.com/investing/best-blue-chip-dividend-stocks-to-buy"
       },
       {
-        "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
-        "url": "https://finance.yahoo.com/m/1310816e-32af-378d-be85-911aa5771793/christmas-tree-sales-offer.html"
+        "title": "How Much You Need Invested to Collect $1,000 a Month From These Dividend Stocks",
+        "url": "https://247wallst.com/investing/2026/12/21/how-much-you-need-invested-to-collect-1000-a-month-from-these-dividend-stocks/"
       },
       {
-        "title": "Sector Update: Consumer Stocks Gain Friday Afternoon",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-gain-friday-183625327.html"
+        "title": "Can Fabric & Home Care Keep PG's Growth Engine Running?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fabric-home-care-keep-pgs-162600451.html"
       },
       {
-        "title": "XLY Vs. Staples: 40% Ahead Over 10 Years",
-        "url": "https://www.trefis.com/stock/xly/articles/636196/40-ahead-of-staples-in-10-years-8-behind-in-5-the-xly-record/2026-12-18"
+        "title": "Skip the crowded AI trade for these 5 safer year-end stock picks",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/skip-crowded-ai-trade-5-135028920.html"
       },
       {
-        "title": "How Is Avery Dennison's Stock Performance Compared to Other Consumer Discretionary Stocks",
-        "url": "https://www.barchart.com/story/news/9345365/how-is-avery-dennison-s-stock-performance-compared-to-other-consumer-discretionary-stocks"
+        "title": "Is Kimberly-Clark Stock Safer Or Riskier Than A Year Ago?",
+        "url": "https://www.trefis.com/stock/kmb/articles/637115/is-kimberly-clark-stock-safer-or-riskier-than-a-year-ago/2026-12-21"
       }
     ]
   },
@@ -22264,7 +22286,7 @@
         "status": "data_available",
         "success": 1,
         "failed": 0,
-        "note": "\u5e02\u573a\u6709\u6570\u636e\uff0c\u5df2\u751f\u6210\u4eca\u65e5\u5c0f\u7ed3",
+        "note": "市场有数据，已生成今日小结",
         "seq": 4
       }
     ],
