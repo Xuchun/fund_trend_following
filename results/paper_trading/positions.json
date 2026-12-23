@@ -22224,7 +22224,7 @@
     "news": [],
     "data_pending": true
   },
-  "last_no_op_utc": "2026-12-23T14:07:27Z",
+  "last_no_op_utc": "2026-12-23T14:28:27Z",
   "download_log": {
     "date": "2026-12-22",
     "attempts": [
@@ -22246,6 +22246,16 @@
         "failed": 0,
         "next_retry_sgt": "2026-12-23 22:30 SGT",
         "seq": 2
+      },
+      {
+        "time_sgt": "2026-12-23 22:28 SGT",
+        "type": "main_probe",
+        "status": "no_data",
+        "success": 0,
+        "failed": 0,
+        "attempt": 2,
+        "next_retry_sgt": "2026-12-23 22:30 SGT",
+        "seq": 3
       }
     ],
     "holiday": null
