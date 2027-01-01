@@ -4,8 +4,8 @@
   "start_date": "2026-06-19",
   "live_start_date": "2026-07-01",
   "initial_nav": 200000.0,
-  "last_update_date": "2026-12-30",
-  "cash": 53649.3972295631,
+  "last_update_date": "2026-12-31",
+  "cash": 53497.33880407647,
   "positions": [
     {
       "ticker": "REGN",
@@ -17,13 +17,13 @@
       "entry_price": 928.1472,
       "shares": 8,
       "stop_loss": 877.8458,
-      "trail_stop": 995.654999,
+      "trail_stop": 996.594752,
       "highest_high": 1068.0,
       "lowest_low": 887.04,
       "atr_at_entry": 25.1507,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1038.25,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 1026.73,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -38,13 +38,13 @@
       "entry_price": 313.3831,
       "shares": 25,
       "stop_loss": 296.9591,
-      "trail_stop": 332.347397,
+      "trail_stop": 332.473031,
       "highest_high": 354.84,
       "lowest_low": 302.18,
       "atr_at_entry": 8.212,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 351.45,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 349.98,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.35,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -80,13 +80,13 @@
       "entry_price": 513.9735,
       "shares": 15,
       "stop_loss": 492.2517,
-      "trail_stop": 546.538797,
+      "trail_stop": 546.553325,
       "highest_high": 576.59,
       "lowest_low": 508.4,
       "atr_at_entry": 10.8609,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 573.65,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 565.59,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.31,
       "entry_regime": "BULL",
       "sector": "Technology"
@@ -101,13 +101,13 @@
       "entry_price": 34.2842,
       "shares": 219,
       "stop_loss": 32.9336,
-      "trail_stop": 36.198457,
+      "trail_stop": 36.250404,
       "highest_high": 38.1374,
       "lowest_low": 34.16,
       "atr_at_entry": 0.6753,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 36.91,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 36.95,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.25,
       "entry_regime": "BULL",
       "sector": "Financial Services"
@@ -122,13 +122,13 @@
       "entry_price": 410.41,
       "shares": 18,
       "stop_loss": 384.9514,
-      "trail_stop": 431.01373,
+      "trail_stop": 431.893293,
       "highest_high": 459.72,
       "lowest_low": 385.0,
       "atr_at_entry": 12.7293,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 455.665,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 457.86,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.22,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -143,13 +143,13 @@
       "entry_price": 26.7367,
       "shares": 285,
       "stop_loss": 25.0669,
-      "trail_stop": 26.529653,
+      "trail_stop": 26.549421,
       "highest_high": 27.9,
       "lowest_low": 25.58,
       "atr_at_entry": 0.8349,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 27.6,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 27.69,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.29,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -164,13 +164,13 @@
       "entry_price": 171.5113,
       "shares": 44,
       "stop_loss": 165.2019,
-      "trail_stop": 170.737416,
+      "trail_stop": 170.844044,
       "highest_high": 178.24,
       "lowest_low": 166.89,
       "atr_at_entry": 3.1547,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 173.85,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 172.63,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Defensive"
@@ -185,13 +185,13 @@
       "entry_price": 157.9978,
       "shares": 47,
       "stop_loss": 149.3652,
-      "trail_stop": 159.033795,
+      "trail_stop": 159.133104,
       "highest_high": 170.8,
-      "lowest_low": 157.5,
+      "lowest_low": 157.15,
       "atr_at_entry": 4.3163,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 160.01,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 158.8,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Healthcare"
@@ -211,8 +211,8 @@
       "lowest_low": 123.59,
       "atr_at_entry": 2.8814,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 134.86,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 133.12,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.23,
       "entry_regime": "BULL",
       "sector": "Communication Services"
@@ -227,13 +227,13 @@
       "entry_price": 183.8537,
       "shares": 41,
       "stop_loss": 166.2009,
-      "trail_stop": 173.418178,
+      "trail_stop": 173.90727,
       "highest_high": 197.51,
       "lowest_low": 170.55,
       "atr_at_entry": 8.8264,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 184.36,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 185.14,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.26,
       "entry_regime": "BULL",
       "sector": "Consumer Cyclical"
@@ -248,13 +248,13 @@
       "entry_price": 1173.2721,
       "shares": 6,
       "stop_loss": 1098.9229,
-      "trail_stop": 1133.820552,
+      "trail_stop": 1135.75152,
       "highest_high": 1215.28,
       "lowest_low": 1115.2,
       "atr_at_entry": 37.1746,
       "R_at_backtest_end": 0.0,
-      "last_known_price": 1154.76,
-      "last_price_date": "2026-12-30",
+      "last_known_price": 1149.4301,
+      "last_price_date": "2026-12-31",
       "entry_commission": 2.11,
       "entry_regime": "BEAR",
       "sector": "Healthcare"
@@ -5094,9 +5094,37 @@
       "nav": 148681.69,
       "regime": "BEAR",
       "spy_close": 729.61
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 148142.27,
+      "regime": "BEAR",
+      "spy_close": 723.41
     }
   ],
-  "pending_exits": [],
+  "pending_exits": [
+    {
+      "ticker": "TFX",
+      "exit_reason": "trailing_stop",
+      "stop_used": 159.1331,
+      "shares": 47,
+      "open_price": 157.84,
+      "entry_price": 157.9978,
+      "entry_date": "2026-11-18",
+      "signal_date": "2026-11-17",
+      "signal_price": 159.55,
+      "signal_strength": 1.0121,
+      "stop_loss": 149.3652,
+      "atr_at_entry": 4.3163,
+      "highest_high": 170.8,
+      "lowest_low": 157.15,
+      "trail_stop_at_exit": 159.133104,
+      "atr_at_exit": 3.889,
+      "detected_date": "2026-12-31",
+      "entry_commission": 2.23,
+      "entry_regime": "BULL"
+    }
+  ],
   "pending_entries": [],
   "signals_history": [
     {
@@ -22227,17 +22255,50 @@
       "exit_signals": [],
       "candidate_signals": [],
       "entry_signals": []
+    },
+    {
+      "date": "2026-12-31",
+      "regime": "BEAR",
+      "spy_close": 723.41,
+      "n_candidates": 0,
+      "n_entries": 0,
+      "n_executed": 0,
+      "n_exits": 1,
+      "n_raw_breakouts": 0,
+      "n_heat_blocked": 0,
+      "n_cash_blocked": 0,
+      "n_corr_reduced": 0,
+      "n_price_filtered": 0,
+      "n_adv_filtered": 0,
+      "n_breakout_filtered": 0,
+      "n_atr_filtered": 0,
+      "n_stop_dist_filtered": 0,
+      "n_volume_filtered": 0,
+      "n_stale_filtered": 0,
+      "spy_pct_above_sma200": -1.4823,
+      "exits_executed": [],
+      "entries_executed": [],
+      "exit_signals": [
+        {
+          "ticker": "TFX",
+          "exit_reason": "trailing_stop",
+          "stop_used": 159.1331,
+          "shares": 47
+        }
+      ],
+      "candidate_signals": [],
+      "entry_signals": []
     }
   ],
-  "last_update_utc": "2026-12-31T07:42:26Z",
+  "last_update_utc": "2027-01-01T07:52:27Z",
   "today_signals": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "regime": "BEAR",
-    "spy_close": 729.61,
+    "spy_close": 723.41,
     "n_candidates": 0,
     "n_entries": 0,
     "n_executed": 0,
-    "n_exits": 0,
+    "n_exits": 1,
     "n_raw_breakouts": 0,
     "n_heat_blocked": 0,
     "n_cash_blocked": 0,
@@ -22249,16 +22310,23 @@
     "n_stop_dist_filtered": 0,
     "n_volume_filtered": 0,
     "n_stale_filtered": 0,
-    "spy_pct_above_sma200": -0.5974,
+    "spy_pct_above_sma200": -1.4823,
     "exits_executed": [],
     "entries_executed": [],
-    "exit_signals": [],
+    "exit_signals": [
+      {
+        "ticker": "TFX",
+        "exit_reason": "trailing_stop",
+        "stop_used": 159.1331,
+        "shares": 47
+      }
+    ],
     "candidate_signals": [],
     "entry_signals": []
   },
   "data_error_log": [],
   "universe_size": 2194,
-  "universe_size_note": "\u6a21\u62df\u4ea4\u6613\u5b9e\u9645\u626b\u63cf\u6570\uff08is_active=True\uff0celigible_days\u2265252\uff0c\u6392\u9664\u7ed3\u6784\u6027\u6807\u76849\u53ea\u53caYahoo Finance\u65e0\u6cd5\u4e0b\u8f7d\u768418\u53ea\uff09\uff1bis_active=True\u603b\u6570\u4e3a3099\uff0c\u5176\u4e2d3\u53ea\u771f\u6b63\u9000\u5e02\uff08TGNA/THS/VTYX\uff09",
+  "universe_size_note": "模拟交易实际扫描数（is_active=True，eligible_days≥252，排除结构性标的9只及Yahoo Finance无法下载的18只）；is_active=True总数为3099，其中3只真正退市（TGNA/THS/VTYX）",
   "last_download_stats": {
     "downloaded_count": 2071,
     "total_scanned": 2071,
@@ -22270,7 +22338,7 @@
     "yf_unavailable_in_pool": 30,
     "total_active": 2939,
     "total_delisted": 1538,
-    "updated_utc": "2027-01-01T03:16:57Z"
+    "updated_utc": "2027-01-01T07:52:33Z"
   },
   "yf_persistent_unavailable": [
     "ACA",
@@ -22381,33 +22449,21 @@
   ],
   "tiingo_universe_synced_utc": "2027-01-01T03:16:57Z",
   "daily_summary": {
-    "date": "2026-12-30",
-    "updated_sgt": "2026-12-31 15:42 SGT",
-    "nav_change_pct": -0.25,
-    "spy_change_pct": -0.9,
-    "vs_spy_pct": 0.65,
+    "date": "2026-12-31",
+    "updated_sgt": "2027-01-01 15:52 SGT",
+    "nav_change_pct": -0.36,
+    "spy_change_pct": -0.85,
+    "vs_spy_pct": 0.49,
     "bullets": [
-      "Fed \u9e70\u6d3e\u6001\u5ea6\u867d\u7136\u6253\u538b\u6574\u4f53\u80a1\u5e02\uff0c\u4f46\u534a\u5bfc\u4f53\u7b49\u79d1\u6280\u884c\u4e1a\u56e0\u957f\u671f\u589e\u957f\u6f5c\u529b\u9884\u671f\u4ecd\u5f3a\u52b2\uff0c\u82af\u7247\u5236\u9020\u5546\u8fde\u7eed\u591a\u5e74\u8dd1\u8d62\u5927\u76d8\u7684\u5386\u53f2\u8868\u73b0\u589e\u5f3a\u4e86\u6295\u8d44\u8005\u5bf9\u8be5\u677f\u5757\u7684\u4fe1\u5fc3\u3002\uff08[Update: US Equity Indexes Sl\u2026](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html)\u3001[Prediction: The Semiconducto\u2026](https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/)\uff09",
-      "\u7b56\u7565\u91cd\u4ed3 Technology \u677f\u5757\u4e2d\u7684 VRSN\uff08+0.7%\uff09\u7b49\u6807\u7684\u76f8\u5bf9\u6297\u8dcc\uff0c\u540c\u65f6\u975e Technology \u91cd\u4ed3\u7684 ANF\uff08-2.7%\uff09\u8dcc\u5e45\u6700\u5927\uff0c\u8fd9\u79cd\u677f\u5757\u8f6e\u52a8\u5bfc\u81f4\u4e86\u7b56\u7565\u4e0e SPY \u7684\u6b63\u504f\u5dee\u3002\uff08[Update: US Equity Indexes Sl\u2026](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html)\uff09",
-      "\u6301\u4ed3\u4e2d ANF \u5355\u65e5\u8dcc\u5e45 2.7% \u5bf9\u51c0\u503c\u9020\u6210 209 \u7f8e\u5143\u8d1f\u8d21\u732e\uff0c\u8fdc\u8d85 VRSN\u3001ONC \u7b49\u4e0a\u6da8\u6807\u7684\u7684\u8d21\u732e\uff0c\u8bf4\u660e\u7b56\u7565\u5728 Consumer Cyclical \u548c Healthcare \u677f\u5757\u7684\u975e\u6838\u5fc3\u6301\u4ed3\u56e0\u5e02\u573a\u98ce\u9669\u89c4\u907f\u800c\u906d\u5230\u96c6\u4e2d\u629b\u552e\u3002\uff08[Update: US Equity Indexes Sl\u2026](https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html)\u3001[Oil Prices, Fed Minutes Cap \u2026](https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html)\uff09",
-      "ASML \u7b49\u9f99\u5934\u79d1\u6280\u4f01\u4e1a\u867d\u9762\u4e34\u5730\u7f18\u653f\u6cbb\u98ce\u9669\u548c\u6ce2\u52a8\u6027\u538b\u529b\uff0c\u4f46\u5176\u5728\u5168\u7403\u4f9b\u5e94\u94fe\u4e2d\u7684\u4e0d\u53ef\u66ff\u4ee3\u5730\u4f4d\u4f7f\u6295\u8d44\u8005\u503e\u5411\u4e8e\u901a\u8fc7 ETF \u5206\u6563\u6301\u4ed3\u800c\u975e\u5b8c\u5168\u89c4\u907f\uff0c\u8fd9\u79cd\u914d\u7f6e\u9700\u6c42\u4e3a\u6574\u4e2a Technology \u677f\u5757\u63d0\u4f9b\u4e86\u6258\u5e95\u652f\u6491\u3002\uff08[How Much ASML Do You Really \u2026](https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html)\uff09"
+      "Consumer Cyclical 板块（如 ANF）今日小幅上涨主要源于市场情绪在午盘后期出现分化，消费类股票相对抗跌，说明投资者对消费复苏前景的预期仍未完全破裂。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html)）",
+      "策略净值相对 SPY 高出 0.49% 的核心原因在于重仓 Consumer Cyclical 板块（ANF +0.4%）获得了正收益，而同期 SPY 下跌 0.85% 主要被技术股（MSI -1.4%）和通讯服务股（DIS -1.3%）的大幅下跌拖累。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html)）",
+      "虽然持仓中 Healthcare 板块（REGN -1.1%、TFX -0.8%、SGRY +0.3%、ONC +0.5%）和其他权重股跌幅均超过大盘，但 Consumer Cyclical 的相对韧性和 Healthcare 中 SGRY、ONC 的逆势上涨贡献了 +98 元收益，有效抵消了 MSI 和 DIS 合计 -222 元的拖累，最终使策略跑赢 SPY。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html)）",
+      "这种分歧反映了市场在大幅调整中对防守性和周期性板块的价值重估，Consumer Cyclical 的抗跌表现验证了策略重仓该板块的配置逻辑仍处于有效期。（[Sector Update: Consumer Stoc…](https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html)）"
     ],
     "news": [
       {
-        "title": "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-third-214738366.html"
-      },
-      {
-        "title": "How Much ASML Do You Really Get Through 3 ETFs?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html"
-      },
-      {
-        "title": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
-        "url": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html"
-      },
-      {
-        "title": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-        "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/"
+        "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html"
       }
     ]
   },
